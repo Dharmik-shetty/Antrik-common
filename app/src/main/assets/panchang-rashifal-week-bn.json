@@ -1,313 +1,17 @@
 {
   "metadata": {
-    "generated_at": "2026-12-11T02:18:42.869792+05:30",
+    "generated_at": "2026-12-12T03:26:25.208785+05:30",
     "language_code": "bn",
     "language_name": "Bengali",
     "timezone": "Asia/Kolkata",
     "reference_standard": "New Delhi / Central India (IST)",
     "ayanamsha": "Lahiri / Chitrapaksha",
     "coverage": {
-      "start_date": "2026-12-11",
-      "end_date": "2026-12-12"
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-13"
     }
   },
   "days": {
-    "2026-12-11": {
-      "date": "2026-12-11",
-      "day_of_week": "Friday",
-      "day_of_week_sanskrit": "শুক্রবরা",
-      "panchang": {
-        "tithi": {
-          "name": "শুক্ল তৃতীয়া",
-          "paksha": "শুক্ল",
-          "description": "শিব ও গৌরী দেবীর অধীনে, নতুন উদ্যোগ, সৃজনশীল প্রকল্প এবং পারিবারিক সাদৃশ্যের জন্য শুভ।"
-        },
-        "nakshatra": {
-          "name": "পূর্ব আশাঢ়া",
-          "ruler": "শুক্র (শুক্র)",
-          "pada": 3,
-          "deity": "Apas (Water Goddess)"
-        },
-        "yoga": {
-          "name": "বৃদ্ধি",
-          "nature": "অনুকূল"
-        },
-        "karana": {
-          "name": "তৈতিল"
-        },
-        "calendar": {
-          "vikram_samvat": 2083,
-          "shaka_samvat": 1948,
-          "amanta_month": "মার্গশির্ষা",
-          "purnimanta_month": "মার্গশির্ষা",
-          "ayana": "Dakshinayana",
-          "ritu": "Hemanta"
-        },
-        "timings_ist": {
-          "sunrise": "07:04 AM",
-          "sunset": "05:25 PM",
-          "rahu_kaal": "10:54 AM - 12:12 PM",
-          "abhijit_muhurat": "11:53 AM - 12:35 PM",
-          "brahma_muhurta": "05:15 AM - 06:10 AM"
-        },
-        "moon_sign_today": "ধনু",
-        "festival_or_vrat": "সাধারণ দিন"
-      },
-      "rashifal": {
-        "Mesha": {
-          "summary": "আত্মিক স্পষ্টতা আপনার দীর্ঘমেয়াদী লক্ষ্যকে সমর্থন করে, ভাগ্য আপনার পাশে হাসে।",
-          "moon_sign_position": "Dhanu",
-          "chandra_house": 9,
-          "transit_effect": "Positive",
-          "general": "একটি বিশাল বিস্তৃত দিন আপনার আশাবাদ ও নৈতিক শক্তি বাড়িয়ে দেয়। আপনার অন্তর্দৃষ্টিপূর্ণ সিদ্ধান্ত সব ক্ষেত্রেই ফলপ্রসূ হবে।",
-          "career": "মেন্টর বা দূরবর্তী সহযোগীদের সঙ্গে সহযোগিতা নতুন দৃষ্টিকোণ এনে দেবে। আপনার সক্রিয় উত্সাহ সহকর্মী ও ব্যবস্থাপকদের অনুপ্রাণিত করবে।",
-          "finance": "বিনিয়োগ বা বিদেশি বাণিজ্যের মাধ্যমে আর্থিক সুযোগ উন্মুক্ত। উচ্চ আত্মবিশ্বাসের পরেও হঠাৎ জল্পনা ঝুঁকি থেকে বিরত থাকুন।",
-          "relationships": "সঙ্গীর সঙ্গে হৃদয়স্পর্শী আলাপ পারস্পরিক বোঝাপড়া বাড়াবে। পরিবারের বয়োজ্যেষ্ঠরা মূল্যবান পরামর্শ ও আশীর্বাদ দেবেন।",
-          "health": "উচ্চ শক্তি আপনার দিন জুড়ে বজায় থাকবে। কোমরের হালকা স্ট্রেচ ও পর্যাপ্ত জল গ্রহণে স্বাস্থ্যের যত্ন নিন।",
-          "lucky_number": 9,
-          "lucky_color": "গাঢ় লাল",
-          "auspicious_time": "০৯:১৫ এএম - ১০:৪৫ এএম",
-          "remedy": "একটি পিপল গাছের কাছে হলুদ ফুল বা হলুদ পানির এক চিমটি অর্পণ করুন।",
-          "ratings": {
-            "career": 5,
-            "finance": 4,
-            "love": 4,
-            "health": 5
-          }
-        },
-        "Vrishabha": {
-          "summary": "ধৈর্য ও আত্মপর্যালোচনা আপনাকে মানসিক ও আর্থিক পরিবর্তন মোকাবেলায় শক্তি দেবে।",
-          "moon_sign_position": "Dhanu",
-          "chandra_house": 8,
-          "transit_effect": "Challenging",
-          "general": "৮ম ঘরের চন্দ্র আপনার অমীমাংসিত চিন্তা ও সম্পদের গভীর মূল্যায়ন করে। পদ্ধতিগতভাবে চ্যালেঞ্জ মোকাবেলা করুন, গোপন সুযোগ উন্মোচিত হবে।",
-          "career": "অফিসের রাজনীতি এড়িয়ে বিস্তারিত ব্যাকগ্রাউন্ড কাজ সম্পন্ন করুন। গবেষণা ও বিশ্লেষণমূলক কাজ চমৎকারভাবে অগ্রসর হবে।",
-          "finance": "শেয়ার্ড ফান্ড, কর ও অপ্রত্যাশিত ব্যয় ঘনিষ্ঠভাবে নজরে রাখুন। বড় আর্থিক প্রতিশ্রুতি বা ঋণ গ্রহণ আজ স্থগিত করুন।",
-          "relationships": "স্বচ্ছ যোগাযোগ বজায় রাখুন, যাতে সঙ্গী বা ঘনিষ্ঠ সাথীর সঙ্গে ভুল বোঝাবুঝি না হয়। প্রিয়জনকে প্রয়োজনীয় স্থান দিন, তাড়াহুড়ো করে সিদ্ধান্ত না নিন।",
-          "health": "অধিক চিন্তা থেকে হজমের ধীরগতি ও ক্লান্তি রোধ করুন। হালকা খাবার গ্রহণ করুন এবং সন্ধ্যায় প্রানায়ামা অনুশীলন করুন।",
-          "lucky_number": 6,
-          "lucky_color": "রূপা সাদা",
-          "auspicious_time": "০২:০০ পিএম - ০৩:৩০ পিএম",
-          "remedy": "মহামৃত্যুঞ্জয় মন্ত্র ১১ বার জপ করুন এবং কপালের উপর চন্দন তিলক লাগান।",
-          "ratings": {
-            "career": 3,
-            "finance": 2,
-            "love": 3,
-            "health": 3
-          }
-        },
-        "Mithuna": {
-          "summary": "সামঞ্জস্যপূর্ণ যোগাযোগের মাধ্যমে সহযোগী উদ্যোগ ও ব্যক্তিগত অংশীদারিত্ব সমৃদ্ধ হবে।",
-          "moon_sign_position": "Dhanu",
-          "chandra_house": 7,
-          "transit_effect": "Positive",
-          "general": "চন্দ্র আপনার অংশীদারিত্বের ঘরকে সক্রিয় করে আপনার সামাজিক আকর্ষণ শীর্ষে। পারস্পরিক সম্মান গড়ে তোলা ফলপ্রসূ জোটের পথ প্রশস্ত করবে।",
-          "career": "গ্রাহক মিটিং ও আলোচনায় ফলপ্রসূ ফলাফল পাবেন। একটি যৌথ প্রকল্প সিনিয়র নেতৃত্বের অনুমোদন পাবে।",
-          "finance": "অংশীদারিত্বের উদ্যোগ ও গ্রাহক-কেন্দ্রিক চুক্তি থেকে শুভ সংবাদ আসবে। হিসাব সমতা বজায় রাখুন এবং বকেয়া ইনভয়েস সতর্কভাবে পর্যালোচনা করুন।",
-          "relationships": "রোমান্টিক সম্পর্ক হাসি ও আবেগগত সমর্থনের মাধ্যমে গভীর হবে। সিঙ্গেলরা সংস্কৃতিবান, আশাবাদী ব্যক্তির সঙ্গে সংযোগ স্থাপন করতে পারেন।",
-          "health": "সামগ্রিক শক্তি স্থিতিশীল, তবে হালকা কিডনি বা নিম্ন পিঠের জড়তা হতে পারে। পর্যাপ্ত জল পান করুন এবং কাজের সময় সঠিক ভঙ্গি বজায় রাখুন।",
-          "lucky_number": 5,
-          "lucky_color": "ইমেরাল্ড সবুজ",
-          "auspicious_time": "১১:০০ এএম - ১২:৩০ এএম",
-          "remedy": "সবুজ মুগ ডাল দান করুন অথবা গরুকে তাজা সবুজ চারা খাওয়ান।",
-          "ratings": {
-            "career": 4,
-            "finance": 4,
-            "love": 5,
-            "health": 4
-          }
-        },
-        "Karka": {
-          "summary": "উদ্দেশ্যপূর্ণ দিন, বাধা অতিক্রম করে পেশাগত কর্তৃত্ব প্রতিষ্ঠা করুন।",
-          "moon_sign_position": "Dhanu",
-          "chandra_house": 6,
-          "transit_effect": "Positive",
-          "general": "আপনার দৃঢ়সংকল্প বাকি কাজ শেষ করতে ও প্রতিদ্বন্দ্বীদের ছাড়িয়ে যেতে সাহায্য করবে। কেন্দ্রীভূত সময়সূচি সন্তোষ ও মানসিক শান্তি দেবে।",
-          "career": "আপনার সমস্যার সমাধান দক্ষতা ঊর্ধ্বতন ও সহকর্মীদের প্রশংসা অর্জন করবে। জটিল কাজ দিন শুরুতে নিন, যখন মনোযোগ সর্বোচ্চ।",
-          "finance": "সেবা-ভিত্তিক উদ্যোগ ও শৃঙ্খলাবদ্ধ ঋণ হ্রাসের মাধ্যমে আর্থিক লাভ হবে। আজ স্বেচ্ছায় ব্যক্তিগত ঋণ প্রদান এড়িয়ে চলুন।",
-          "relationships": "ছোটখাটো গৃহস্থালি মতবিরোধকে নীতিগত বিতর্কে রূপান্তরিত করা থেকে বিরত থাকুন। সহানুভূতি ও ধৈর্যপূর্ণ শোনার মাধ্যমে ঘরে দ্রুত সাদৃশ্য ফিরে আসবে।",
-          "health": "শক্তির মাত্রা উল্লেখযোগ্যভাবে বাড়বে, দীর্ঘস্থায়ী অসুস্থতা কমবে। সন্ধ্যায় উষ্ণ হার্বাল চা গ্রহণ করুন।",
-          "lucky_number": 2,
-          "lucky_color": "মুক্তা সাদা",
-          "auspicious_time": "০৮:০০ এএম - ০৯:৩০ এএম",
-          "remedy": "সকালে তুলসির গাছের মূলের কাছে দুধ ও পানির মিশ্রণ অর্পণ করুন।",
-          "ratings": {
-            "career": 5,
-            "finance": 4,
-            "love": 3,
-            "health": 4
-          }
-        },
-        "Simha": {
-          "summary": "Creative inspiration and joyful intellect elevate your confidence and social presence.",
-          "moon_sign_position": "Dhanu",
-          "chandra_house": 5,
-          "transit_effect": "Positive",
-          "general": "The 5th house Moon awakens your artistic passions, strategic intellect, and good cheer. You will naturally inspire those around you with your warm optimism.",
-          "career": "Creative projects, presentations, and educational strategies receive widespread acclaim. Your ability to think outside conventional frameworks sets you apart.",
-          "finance": "Favorable indications for speculative gains, though reasoned restraint remains essential. Past smart investments yield steady, comforting dividends.",
-          "relationships": "Romance blossoms with sweet surprises and uplifting dialogue. Spending joyful moments with children will bring emotional revitalization.",
-          "health": "Your vitality is vibrant and robust throughout the day. Channel your exuberance into sports or an active evening walk.",
-          "lucky_number": 1,
-          "lucky_color": "Golden Yellow",
-          "auspicious_time": "01:30 PM - 03:00 PM",
-          "remedy": "Chant the Gayatri Mantra 24 times facing East during morning hours.",
-          "ratings": {
-            "career": 5,
-            "finance": 4,
-            "love": 5,
-            "health": 4
-          }
-        },
-        "Kanya": {
-          "summary": "Prioritize domestic tranquility and emotional grounding to sustain outer progress.",
-          "moon_sign_position": "Dhanu",
-          "chandra_house": 4,
-          "transit_effect": "Neutral",
-          "general": "A reflective transit turns your attention toward personal foundation, family, and inner peace. Balancing domestic priorities with work commitments brings lasting calm.",
-          "career": "Work from a quiet, organized space to maximize your productivity. Take time to thoroughly review documentation before final sign-offs.",
-          "finance": "Expenditures on home comfort, family welfare, or vehicle upkeep may arise. Budget strictly to prevent unnecessary expenses on luxury decor.",
-          "relationships": "Show extra care and attentiveness toward your mother's well-being and feelings. A heartfelt dinner with loved ones brings genuine emotional warmth.",
-          "health": "Guard against chest congestion or emotional fatigue from work stress. Practice deep abdominal breathing and wind down early tonight.",
-          "lucky_number": 7,
-          "lucky_color": "Pastel Blue",
-          "auspicious_time": "03:30 PM - 05:00 PM",
-          "remedy": "Apply a chandan (sandalwood) mark on your throat and recite 'Om Namo Bhagavate Vasudevaya'.",
-          "ratings": {
-            "career": 3,
-            "finance": 3,
-            "love": 4,
-            "health": 3
-          }
-        },
-        "Tula": {
-          "summary": "Courage, sharp communication, and active networking deliver fruitful outcomes.",
-          "moon_sign_position": "Dhanu",
-          "chandra_house": 3,
-          "transit_effect": "Positive",
-          "general": "The 3rd house Moon enhances your initiative, communication skills, and willpower. Short travels or networking initiatives will yield highly promising contacts.",
-          "career": "Your ideas will find ready acceptance in team meetings and marketing drives. Siblings or close associates may provide useful leads for your career growth.",
-          "finance": "Gains are indicated through media, sales, publishing, or quick-turnaround assignments. Financial stability allows you to plan your upcoming investments safely.",
-          "relationships": "Vibrant and cheerful conversations bridge any prior distance with siblings or peers. Your charming demeanor makes social interactions delightfully pleasant.",
-          "health": "Physical agility remains high, making it a great day for fitness routines. Protect your throat and shoulders from sudden winter drafts.",
-          "lucky_number": 6,
-          "lucky_color": "Rose Pink",
-          "auspicious_time": "10:00 AM - 11:30 AM",
-          "remedy": "Offer white sweets or rice kheer to young girls or a temple deity.",
-          "ratings": {
-            "career": 4,
-            "finance": 4,
-            "love": 4,
-            "health": 5
-          }
-        },
-        "Vrischika": {
-          "summary": "Focus on value creation, sweet speech, and prudent financial accumulation.",
-          "moon_sign_position": "Dhanu",
-          "chandra_house": 2,
-          "transit_effect": "Positive",
-          "general": "The Moon moving through your 2nd house directs your energy toward material security and family harmony. Thoughtful speech will resolve lingering concerns smoothly.",
-          "career": "Your practical inputs on budgeting and corporate communication gain respect. Stick to established methods rather than experimenting with untested workflows.",
-          "finance": "Wealth accumulation trends look favorable, with potential inflows from past efforts. It is an excellent day to review bank savings and set prudent financial goals.",
-          "relationships": "A peaceful environment prevails at home as family members support your choices. Expressing gratitude openly strengthens mutual bonds.",
-          "health": "Take mindful care of throat, teeth, and vocal cords today. Avoid excessively spicy or very cold foods to preserve your vitality.",
-          "lucky_number": 9,
-          "lucky_color": "Deep Maroon",
-          "auspicious_time": "12:30 PM - 02:00 PM",
-          "remedy": "Feed jaggery and wheat flour rotis to stray animals or a brown cow.",
-          "ratings": {
-            "career": 4,
-            "finance": 5,
-            "love": 4,
-            "health": 4
-          }
-        },
-        "Dhanu": {
-          "summary": "Renewed self-confidence and magnetic appeal place you in the center of action.",
-          "moon_sign_position": "Dhanu",
-          "chandra_house": 1,
-          "transit_effect": "Positive",
-          "general": "With the Moon transiting your lagna, mental clarity and self-assurance shine brightly. You feel energized to take charge of your personal and professional path.",
-          "career": "Leadership responsibilities fall naturally to you, and your vision commands respect. Take decisive steps on projects that reflect your authentic strengths.",
-          "finance": "A balanced cash flow brings ease of mind and opens avenues for self-development. Invest in learning, physical fitness, or professional skill-building.",
-          "relationships": "Your warmth and generous spirit enchant those around you today. Clear and loving communication will dissolve any lingering relationship hesitations.",
-          "health": "Vitality is robust, though you must stay mindful of overexertion. Ensure adequate hydration and balanced nutrition throughout your busy schedule.",
-          "lucky_number": 3,
-          "lucky_color": "Saffron Yellow",
-          "auspicious_time": "07:30 AM - 09:00 AM",
-          "remedy": "Apply a saffron or turmeric tilak on your forehead and recite Guru Stotram.",
-          "ratings": {
-            "career": 5,
-            "finance": 4,
-            "love": 4,
-            "health": 5
-          }
-        },
-        "Makara": {
-          "summary": "Embrace quiet contemplation and conserve your energy to recharge inner reserves.",
-          "moon_sign_position": "Dhanu",
-          "chandra_house": 12,
-          "transit_effect": "Challenging",
-          "general": "A 12th house transit signals a time for introspection, solitude, and spiritual renewal. Stepping back from external noise will give you clarity for the days ahead.",
-          "career": "Focus on back-end research, international communications, or solitary tasks. Avoid initiating contentious discussions or taking on commitments beyond your bandwidth.",
-          "finance": "Expenses may lean toward health, charitable donations, or travel preparations. Maintain strict budget controls to prevent unintended financial drain.",
-          "relationships": "Guard against emotional withdrawal by communicating gently with your loved ones. Solitary meditation or prayer will bring you a profound sense of inner peace.",
-          "health": "Ensure adequate, undisturbed sleep to refresh tired eyes and mental nerves. A warm foot bath with salt before bedtime will induce restorative rest.",
-          "lucky_number": 8,
-          "lucky_color": "Cobalt Blue",
-          "auspicious_time": "04:30 PM - 06:00 PM",
-          "remedy": "Light an oil lamp (diya) with sesame oil under a Peepal tree or in a temple in the evening.",
-          "ratings": {
-            "career": 3,
-            "finance": 2,
-            "love": 3,
-            "health": 3
-          }
-        },
-        "Kumbha": {
-          "summary": "Networking and aspiration fulfillment bring substantial satisfaction and progress.",
-          "moon_sign_position": "Dhanu",
-          "chandra_house": 11,
-          "transit_effect": "Positive",
-          "general": "The 11th house Moon highlights gains, fruitful friendships, and realization of goals. Reconnecting with influential peers will open promising doors for future success.",
-          "career": "Collective group projects and committee tasks move forward seamlessly. Your capacity to innovate within larger frameworks will earn well-deserved recognition.",
-          "finance": "Expect financial gains through professional networks, bonuses, or past efforts. Long-term investment plans initiated today have promising growth potential.",
-          "relationships": "Social outings and engaging gatherings bring spontaneous joy and camaraderie. A friend may offer meaningful support that brightens your personal outlook.",
-          "health": "Energy levels remain remarkably high and steady across the day. Maintain physical balance with light calf and ankle exercises.",
-          "lucky_number": 4,
-          "lucky_color": "Electric Blue",
-          "auspicious_time": "01:00 PM - 02:30 PM",
-          "remedy": "Distribute black sesame seeds or mustard oil to the needy or a Shani temple.",
-          "ratings": {
-            "career": 5,
-            "finance": 5,
-            "love": 4,
-            "health": 4
-          }
-        },
-        "Meena": {
-          "summary": "Professional authority and public recognition reward your steady dedication.",
-          "moon_sign_position": "Dhanu",
-          "chandra_house": 10,
-          "transit_effect": "Positive",
-          "general": "The Moon gracing your 10th house amplifies your reputation, career drive, and leadership ability. Your disciplined work ethic inspires both peers and seniors.",
-          "career": "Opportunities to showcase your expertise or spearhead key operations will arise. Higher authorities will readily notice and appreciate your conscientious attitude.",
-          "finance": "Career-linked earnings and business profits reflect consistent positive momentum. Channel your resources into practical assets that support professional longevity.",
-          "relationships": "Balancing professional duty with family presence ensures enduring mutual contentment. Your family takes pride in your career milestones and achievements.",
-          "health": "Overall health is steady, though physical stamina requires timely meals. Practice gentle knee exercises and avoid prolonged standing without breaks.",
-          "lucky_number": 3,
-          "lucky_color": "Bright Gold",
-          "auspicious_time": "10:30 AM - 12:00 PM",
-          "remedy": "Recite the Vishnu Sahasranama or chant 'Om Namo Narayanaya' 108 times.",
-          "ratings": {
-            "career": 5,
-            "finance": 4,
-            "love": 4,
-            "health": 4
-          }
-        }
-      }
-    },
     "2026-12-12": {
       "date": "2026-12-12",
       "day_of_week": "Saturday",
@@ -601,6 +305,303 @@
             "finance": 5,
             "love": 4,
             "health": 5
+          }
+        }
+      }
+    },
+    "2026-12-13": {
+      "date": "2026-12-13",
+      "day_of_week": "Sunday",
+      "day_of_week_sanskrit": "রবিবার",
+      "panchang": {
+        "tithi": {
+          "name": "শুক্ল পঞ্চমী",
+          "paksha": "শুক্ল",
+          "description": "শুভ সূচনা, সৃজনশীল উদ্যোগ এবং আধ্যাত্মিক ভক্তির জন্য অনুকূল, শ্রী রাম ও মা সীতা’র ঐশ্বরিক মিলনের সঙ্গে যুক্ত।"
+        },
+        "nakshatra": {
+          "name": "ধনিষ্ঠা",
+          "ruler": "মঙ্গল (মার্স)",
+          "pada": 3,
+          "deity": "Ashta Vasus"
+        },
+        "yoga": {
+          "name": "হার্ষণ",
+          "nature": "ভাগ্যবান"
+        },
+        "karana": {
+          "name": "বব",
+          "nature": "Benefic"
+        },
+        "calendar": {
+          "vikram_samvat": 2083,
+          "shaka_samvat": 1948,
+          "amanta_month": "মার্ঘশির্ষা",
+          "purnimanta_month": "মার্ঘশির্ষা",
+          "ayana": "Dakshinayana",
+          "ritu": "Hemanta"
+        },
+        "timings_ist": {
+          "sunrise": "07:05 AM",
+          "sunset": "05:26 PM",
+          "rahu_kaal": "04:08 PM - 05:26 PM",
+          "abhijit_muhurat": "11:54 AM - 12:36 PM",
+          "brahma_muhurta": "05:16 AM - 06:10 AM"
+        },
+        "moon_sign_today": "কুম্ভ",
+        "festival_or_vrat": "বিবাহ পঞ্চমী"
+      },
+      "rashifal": {
+        "Mesha": {
+          "summary": "সমাজিক লাভ এবং পেশাগত নেটওয়ার্কিং আপনার মনোবলকে আজ বাড়িয়ে দেবে।",
+          "moon_sign_position": "Kumbha",
+          "chandra_house": 11,
+          "transit_effect": "Positive",
+          "general": "আপনার একাদশ ঘরে চন্দ্রের আলোকিত হওয়া দীর্ঘদিনের ইচ্ছাগুলো পূরণের দরজা খুলে দেয়। সমমনা ব্যক্তিদের সঙ্গে সহযোগিতা আনন্দ ও বাস্তব অগ্রগতি দুটোই দেবে।",
+          "career": "আপনার ধারণাগুলো দলীয় সদস্য ও ঊর্ধ্বতনদের কাছ থেকে ইতিবাচক স্বীকৃতি পাবে। নতুন প্রকল্প উপস্থাপন বা পেশাগত নেটওয়ার্ক বিস্তারের জন্য আজ আদর্শ দিন।",
+          "finance": "নতুন প্যাসিভ বা দ্বিতীয় আয়ের পথ আনন্দময়ভাবে খুলে আসতে পারে। যৌথ বিনিয়োগ ও কৌশলগত আর্থিক পরিকল্পনা অত্যন্ত অনুকূল।",
+          "relationships": "বয়স্ক ভাইবোন ও বিশ্বস্ত সঙ্গীদের সঙ্গে আপনার মিথস্ক্রিয়া উষ্ণ হবে। প্রিয়জনের সঙ্গে সৎ ও হৃদয়গ্রাহী কথোপকথনে স্বস্তি পাবেন।",
+          "health": "শক্তি দৃঢ় থাকে, দিনের পুরো সময়ে অলসতা দূরে থাকে। পর্যাপ্ত পানি পান করুন এবং হালকা শারীরিক স্ট্রেচ যোগ করুন।",
+          "lucky_number": 9,
+          "lucky_color": "গাঢ় লাল",
+          "auspicious_time": "১০:৩০ AM - ১২:০০ PM",
+          "remedy": "সকালবেলায় লাল চন্দন গুঁড়ো মিশ্রিত অর্ঘ্য (পানি) সূর্য দেবকে অর্পণ করুন।",
+          "ratings": {
+            "career": 5,
+            "finance": 5,
+            "love": 4,
+            "health": 4
+          }
+        },
+        "Vrishabha": {
+          "summary": "পেশাগত দায়িত্বের প্রতি মনোযোগ দিন এবং তা সম্মানজনক মর্যাদা এনে দেবে।",
+          "moon_sign_position": "Kumbha",
+          "chandra_house": 10,
+          "transit_effect": "Positive",
+          "general": "দশম ঘরের চন্দ্রের উৎপাদনশীল গমন আপনার সংগঠন দক্ষতা ও নেতৃত্বের গুণকে উজ্জ্বল করে। ধৈর্য্য সহ কাজ করুন যাতে এই শক্তি সর্বোচ্চভাবে কাজে লাগানো যায়।",
+          "career": "অধিকর্তা আপনার ধারাবাহিক নিষ্ঠা ও শৃঙ্খলা লক্ষ্য করবেন। বাকি থাকা প্রশাসনিক কাজ সম্পন্ন করলে হঠাৎ স্বস্তি ও সন্তুষ্টি পাবেন।",
+          "finance": "আপনার আর্থিক অবস্থা দৃঢ়, ক্যারিয়ার সাফল্য থেকে ধীরে ধীরে লাভ হবে। মর্যাদাপূর্ণ বিলাসবহুল জিনিসে হঠাৎ খরচ এড়িয়ে চলুন।",
+          "relationships": "কাজের চাপ পরিবারিক মুহূর্তকে ছাপিয়ে না যেতে দিন। সঙ্গীর সঙ্গে সংক্ষিপ্ত আলোচনা কোনো গৃহস্থালির অস্পষ্টতা দূর করবে।",
+          "health": "ডেস্কে দীর্ঘ সময় কাজের ফলে কাঁধ বা গলায় হালকা জড়তা হতে পারে। নিয়মিত বিরতি নিন এবং সঠিক ভঙ্গি বজায় রাখুন।",
+          "lucky_number": 6,
+          "lucky_color": "রূপা সাদা",
+          "auspicious_time": "০২:১৫ PM - ০৩:৪৫ PM",
+          "remedy": "প্রাচ্যের দিকে মুখ করে গায়ত্রি মন্ত্র ১১ বার উচ্চারণ করুন।",
+          "ratings": {
+            "career": 5,
+            "finance": 4,
+            "love": 3,
+            "health": 4
+          }
+        },
+        "Mithuna": {
+          "summary": "আশাবাদ ও আধ্যাত্মিক বিস্তার আপনার সিদ্ধান্তকে নির্দেশ করবে।",
+          "moon_sign_position": "Kumbha",
+          "chandra_house": 9,
+          "transit_effect": "Positive",
+          "general": "চন্দ্র আপনার নবম ঘরে প্রবেশের সঙ্গে ভাগ্যবান তরঙ্গ আসে, যা উচ্চ জ্ঞান ও সৌভাগ্যকে নির্দেশ করে। উন্মুক্ত মন আপনাকে মূল্যবান গুরু ও নতুন দৃষ্টিভঙ্গির দিকে নিয়ে যাবে।",
+          "career": "দূরবর্তী সহযোগিতা, গবেষণা বা প্রকাশনা সংক্রান্ত সুযোগগুলো গতি পাবে। আপনার স্বাভাবিক যোগাযোগ দক্ষতা কৌশলগত দিকনির্দেশনা চাওয়া মানুষকে অনুপ্রাণিত করবে।",
+          "finance": "পরিকল্পিত আর্থিক লেনদেন ও দীর্ঘমেয়াদী বিনিয়োগের পথে ভাগ্য অনুকূল। শিক্ষা বা তীর্থযাত্রা সংক্রান্ত ব্যয় অন্তর্দৃষ্টির সন্তুষ্টি দেবে।",
+          "relationships": "দার্শনিক আলাপচারিতা সঙ্গীর সঙ্গে আবেগিক বন্ধনকে শক্তিশালী করবে। বয়োজ্যেষ্ঠদের জ্ঞানকে সম্মান করলে তাদের হৃদয়গ্রাহী আশীর্বাদ আপনার ঘরে আসবে।",
+          "health": "মানসিক শান্তি শারীরিক সুস্থতায় রূপান্তরিত হয়। সকালের প্রানায়ামা আপনার চিন্তাকে স্থিতিশীল ও শান্ত রাখবে।",
+          "lucky_number": 5,
+          "lucky_color": "ইমেরাল্ড সবুজ",
+          "auspicious_time": "০৯:০০ AM - ১০:৩০ AM",
+          "remedy": "গরুকে সবুজ ঘাস বা তাজা পালং শাক খাওয়ান।",
+          "ratings": {
+            "career": 4,
+            "finance": 4,
+            "love": 5,
+            "health": 5
+          }
+        },
+        "Karka": {
+          "summary": "এই রূপান্তরমূলক গমনকালে ধৈর্য্য ও অন্তর্দৃষ্টিপূর্ণ জ্ঞান গড়ে তুলুন।",
+          "moon_sign_position": "Kumbha",
+          "chandra_house": 8,
+          "transit_effect": "Challenging",
+          "general": "অষ্টম ঘরের চন্দ্রের প্রভাব গভীর আত্মপর্যালোচনা, আবেগিক পরিপক্কতা ও বিচক্ষণতা দাবি করে। তাড়াহুড়ো সিদ্ধান্ত এড়িয়ে জটিল পরিস্থিতিকে স্বাভাবিকভাবে সমাধান হতে দিন।",
+          "career": "গোপনীয় কর্মস্থল তথ্য গোপনীয়তা বজায় রেখে আপনার সুনাম রক্ষা করুন। নতুন উদ্যোগের চেয়ে একাকী গবেষণা বা অডিট কাজের দিকে মনোযোগ দিন।",
+          "finance": "আজ স্পেকুলেটিভ ট্রেড, অযাচিত ঋণ বা হঠাৎ ক্রয় থেকে দূরে থাকুন। যৌথ হিসাব ও বীমা নীতিগুলো সতর্কতার সঙ্গে পর্যালোচনা করুন।",
+          "relationships": "আবেগিক সংবেদনশীলতা বাড়তে পারে; দোষারোপ না করে কোমলভাবে আপনার অনুভূতি প্রকাশ করুন। সঙ্গীকে স্থান দিন, তা পারস্পরিক প্রশংসা বাড়াবে।",
+          "health": "হালকা, তাজা খাবার গ্রহণ করে হজমের অস্বস্তি রোধ করুন। গোপন স্ট্রেস মুক্তির জন্য ধ্যানের সময় দিন।",
+          "lucky_number": 2,
+          "lucky_color": "মুক্তা সাদা",
+          "auspicious_time": "০৬:০০ PM - ০৭:১৫ PM",
+          "remedy": "রুদ্রাক্ষ মালা ব্যবহার করে 'ওঁ নামঃ শিবায়' ১০৮ বার জপ করুন।",
+          "ratings": {
+            "career": 3,
+            "finance": 2,
+            "love": 3,
+            "health": 3
+          }
+        },
+        "Simha": {
+          "summary": "পারস্পরিক সম্মান, সক্রিয় শোনা ও সমন্বিত আলোচনার মাধ্যমে অংশীদারিত্ব সমৃদ্ধ হবে।",
+          "moon_sign_position": "Kumbha",
+          "chandra_house": 7,
+          "transit_effect": "Positive",
+          "general": "চন্দ্র আপনার সপ্তম ঘরে অবস্থান করে জনসাধারণের কূটনীতি ও ব্যক্তিগত জোটকে উজ্জ্বল করে। গর্বকে সহানুভূতির সঙ্গে সামঞ্জস্য করলে সামাজিক সাদৃশ্য বৃদ্ধি পাবে।",
+          "career": "সহযোগী প্রকল্প, যৌথ চুক্তি ও ক্লায়েন্ট মিথস্ক্রিয়া ফলপ্রসূ হবে। আপনার আকর্ষণীয় উপস্থিতি আলোচনাকে মসৃণ ও পারস্পরিক লাভজনক করে তুলবে।",
+          "finance": "ব্যবসায়িক অংশীদারিত্ব বা সঙ্গীর সমর্থন থেকে আর্থিক লাভের সম্ভাবনা আছে। পারস্পরিক চুক্তি সতর্কতার সঙ্গে পর্যালোচনা করুন যাতে শর্তগুলো স্পষ্ট থাকে।",
+          "relationships": "বিবাহ ও রোমান্টিক সম্পর্ক উষ্ণ পুনর্জীবন পাবে। শান্ত সন্ধ্যায় ডিনার পরিকল্পনা করলে আবেগিক বন্ধন দৃঢ় হবে।",
+          "health": "হাইড্রেটেড থাকুন এবং অতিরিক্ত মশলাদার খাবার এড়িয়ে চলুন। হালকা সন্ধ্যাবেলা হাঁটা স্নায়ুতন্ত্রকে শান্ত করবে।",
+          "lucky_number": 1,
+          "lucky_color": "সোনালী হলুদ",
+          "auspicious_time": "১১:১৫ AM - ১২:৪৫ PM",
+          "remedy": "পাখিদের গম দান করুন এবং আপনার পিতা বা বয়স্ক শিক্ষককে সম্মান জানান।",
+          "ratings": {
+            "career": 4,
+            "finance": 4,
+            "love": 5,
+            "health": 4
+          }
+        },
+        "Kanya": {
+          "summary": "সতর্ক মনোযোগ আপনাকে চ্যালেঞ্জ অতিক্রমে ও রুটিন কাজে উৎকর্ষে সাহায্য করবে।",
+          "moon_sign_position": "Kumbha",
+          "chandra_house": 6,
+          "transit_effect": "Positive",
+          "general": "চন্দ্র আপনার ষষ্ঠ ঘরে অবস্থান করলে বিশ্লেষণাত্মক নির্ভুলতা ও সমস্যার সমাধানের ক্ষমতা বাড়ে। আপনি দৈনন্দিন দায়িত্বগুলো তীক্ষ্ণ দক্ষতা ও শান্ত স্বভাবের সঙ্গে সামলাবেন।",
+          "career": "আপনি বাকি থাকা কর্মস্থল বিরোধ বা ব্যুরোক্রেটিক কাজ সমাধানে অগ্রগামী। সূক্ষ্ম বিবরণে আপনার মনোযোগ সহকর্মীদের জন্য মানদণ্ড স্থাপন করবে।",
+          "finance": "অপ্রয়োজনীয় ব্যয় নিয়ন্ত্রণে রেখে আপনি আর্থিক শৃঙ্খলা বজায় রাখবেন। ঋণ নিষ্পত্তি বা পুরনো বকেয়া আদায়ে অনুকূল ফলাফল সম্ভব।",
+          "relationships": "ব্যক্তিগত সম্পর্কের ক্ষেত্রে সমালোচনার বদলে সহানুভূতি প্রকাশ করুন। সহায়ক মনোভাব পরিবারে বিশ্বাস বাড়াবে।",
+          "health": "প্রোবায়োটিক খাবার অন্তর্ভুক্ত করে গাট স্বাস্থ্যের যত্ন নিন। শৃঙ্খলাবদ্ধ ঘুমের সময়সূচি শক্তি বজায় রাখবে।",
+          "lucky_number": 5,
+          "lucky_color": "পাস্টেল সবুজ",
+          "auspicious_time": "০৮:১৫ AM - ০৯:৪৫ AM",
+          "remedy": "সন্ধ্যায় পিপল গাছের নিচে তিলের তেল দিয়ে দীপ জ্বালান।",
+          "ratings": {
+            "career": 5,
+            "finance": 4,
+            "love": 3,
+            "health": 4
+          }
+        },
+        "Tula": {
+          "summary": "সৃজনশীল বুদ্ধি ও আবেগিক উষ্ণতা আপনার ব্যক্তিগত ও সামাজিক জীবনকে আলোকিত করবে।",
+          "moon_sign_position": "Kumbha",
+          "chandra_house": 5,
+          "transit_effect": "Positive",
+          "general": "চন্দ্র আপনার পঞ্চম ঘরে প্রবেশ করে কল্পনাপ্রবণ ধারণা, আনন্দময় প্রকাশ ও শিক্ষাগত সাফল্যকে উদ্দীপিত করে। আপনার প্রকৃত শিল্পী আত্মা প্রকাশের সুযোগ নিন।",
+          "career": "মূলধারার কৌশল ও শিল্পী সমাধানগুলো সহযোগীদের প্রশংসা পাবে। শিক্ষা, মিডিয়া বা পরামর্শে যুক্তরা ফলপ্রসূ দিন উপভোগ করবে।",
+          "finance": "সতর্কভাবে গবেষণা করে করা বিনিয়োগে সম্ভাব্য লাভ দেখা দেবে। হঠাৎ জুয়া এড়িয়ে বৈচিত্র্যময়, গবেষিত সম্পদে মনোযোগ দিন।",
+          "relationships": "রোমান্টিক শক্তি মনোমুগ্ধকর, খেলাধুলাপূর্ণ উষ্ণতা ও অন্তরঙ্গতা যোগাবে। সন্তানদের সঙ্গে সময় কাটালে গভীর আনন্দ ও হাসি পাবেন।",
+          "health": "আপনার আবেগিক অবস্থা উচ্ছল, যা শারীরিক শক্তিকে ইতিবাচকভাবে প্রভাবিত করে। সৃজনশীল শখ বা সঙ্গীতের মাধ্যমে মনকে শান্ত রাখুন।",
+          "lucky_number": 7,
+          "lucky_color": "গোলাপী গোলাপি",
+          "auspicious_time": "০১:৩০ PM - ০৩:০০ PM",
+          "remedy": "স্নান পর সিল্ক তিলের তিলক কপালে লাগান।",
+          "ratings": {
+            "career": 4,
+            "finance": 4,
+            "love": 5,
+            "health": 5
+          }
+        },
+        "Vrischika": {
+          "summary": "গৃহস্থালির শান্তি ও অন্তর্দৃষ্টিপূর্ণ আবেগিক পুনর্জীবনকে অগ্রাধিকার দিন।",
+          "moon_sign_position": "Kumbha",
+          "chandra_house": 4,
+          "transit_effect": "Neutral",
+          "general": "চতুর্থ ঘরের চন্দ্র আপনাকে আপনার ব্যক্তিগত আশ্রয় ও পারিবারিক বন্ধনে স্বস্তি খুঁজতে উদ্বুদ্ধ করে। গৃহ পরিবেশের উন্নতি আপনার অভ্যন্তরীণ নিরাপত্তা বাড়াবে।",
+          "career": "বাড়ি থেকে কাজ বা শান্ত মনোযোগ প্রয়োজন এমন কাজগুলো বাহ্যিক বিঘ্ন ছাড়াই সহজে চলবে। অফিসের টান গৃহে আনবেন না।",
+          "finance": "গৃহ সংস্কার, গাড়ি রক্ষণাবেক্ষণ বা গৃহসামগ্রীতে ব্যয় বাড়তে পারে। ধৈর্য্যপূর্ণ পরিকল্পনা করলে রিয়েল এস্টেট বিষয়েও অনুকূল ফল পাবেন।",
+          "relationships": "মা বা মাতৃবয়সী বয়োজ্যেষ্ঠদের সঙ্গে সংযোগ গভীর আবেগিক সান্ত্বনা দেবে। সহানুভূতিপূর্ণ শোনা ছোটখাটো গৃহস্থালির মতবিরোধ মিটিয়ে দেবে।",
+          "health": "শীতল আবহাওয়ায় বক্ষ ও শ্বাসযন্ত্রের যত্ন নিন। তুলসী ও আদা দিয়ে গরম হার্বাল ইনফিউশন উপকারী হবে।",
+          "lucky_number": 3,
+          "lucky_color": "গাঢ় লাল",
+          "auspicious_time": "০৭:৩০ AM - ০৯:০০ AM",
+          "remedy": "সকালে হনুমান চ্যালিসা নিবেদিতভাবে পাঠ করুন।",
+          "ratings": {
+            "career": 3,
+            "finance": 3,
+            "love": 4,
+            "health": 3
+          }
+        },
+        "Dhanu": {
+          "summary": "দৃঢ় উদ্যোগ, কার্যকর যোগাযোগ ও স্বল্প ভ্রমণ ফলপ্রসূ হবে।",
+          "moon_sign_position": "Kumbha",
+          "chandra_house": 3,
+          "transit_effect": "Positive",
+          "general": "চন্দ্র আপনার তৃতীয় ঘরে প্রবেশের সঙ্গে সাহস ও উদ্যোগের গতি বাড়ে। আপনার অন্তর্দৃষ্টি বিশ্বাস করুন এবং আত্মবিশ্বাসের সঙ্গে অগ্রসর হন।",
+          "career": "মার্কেটিং, লেখালেখি ও উপস্থাপনা আজ বিশেষভাবে প্রভাবশালী হবে। স্পষ্ট যোগাযোগ দলকে প্রেরণা দেবে।",
+          "finance": "স্বল্প ভ্রমণ, ডিজিটাল লেনদেন বা ফ্রিল্যান্স কাজের মাধ্যমে মাঝারি লাভের সম্ভাবনা আছে। আর্থিক সংযম নগদ প্রবাহকে স্থিতিশীল রাখবে।",
+          "relationships": "ভাইবোন, চাচা-চাচী ও প্রতিবেশীর সঙ্গে বন্ধন উষ্ণ হবে। হঠাৎ আউটিং বা ফোন কল হৃদয়গ্রাহী স্মৃতি তৈরি করবে।",
+          "health": "শক্তি উচ্চ, যা সক্রিয় কাজ সহজ করে। কাঁধ ও বাহু নমনীয়তা বজায় রাখতে মাঝারি ব্যায়াম করুন।",
+          "lucky_number": 3,
+          "lucky_color": "কেশর",
+          "auspicious_time": "০৩:৩০ PM - ০৫:০০ PM",
+          "remedy": "মাথায় কেশর বা হলুদের তিলক লাগান।",
+          "ratings": {
+            "career": 5,
+            "finance": 4,
+            "love": 4,
+            "health": 5
+          }
+        },
+        "Makara": {
+          "summary": "আর্থিক সংযম ও সৌজন্যমূলক যোগাযোগ পারিবারিক স্থিতিশীলতা বাড়াবে।",
+          "moon_sign_position": "Kumbha",
+          "chandra_house": 2,
+          "transit_effect": "Positive",
+          "general": "দ্বিতীয় ঘরের চন্দ্র সম্পদ সঞ্চয়, মূল্যবোধ ও ভদ্র ভাষা তুলে ধরে। কৃতজ্ঞতা চর্চা করলে পরিবারে সাদৃশ্য বৃদ্ধি পাবে।",
+          "career": "আপনার বাস্তবিক দিকনির্দেশনা ও মাটিতে টিকে থাকা পদ্ধতি দলীয় আলোচনায় মূল্যবান। বাজেট, সম্পদ বণ্টন ও বাস্তবিক লক্ষ্য নির্ধারণে মনোযোগ দিন।",
+          "finance": "সঞ্চয় বৃদ্ধি ও পরিকল্পিত আর্থিক সিদ্ধান্তের জন্য অনুকূল সংকেত আছে। সম্পদ রক্ষা ও অপ্রয়োজনীয় ব্যয় কমাতে দৃঢ় উপায় পাবেন।",
+          "relationships": "মিষ্টি কথাবার্তা ঘনিষ্ঠ আত্মীয়দের সঙ্গে অতীতের ভুল বোঝাবুঝি মিটিয়ে দেবে। পারিবারিক ডিনার উষ্ণতা ও পারস্পরিক প্রশংসা বাড়াবে।",
+          "health": "মুখের স্বাস্থ্য ও সুষম পুষ্টিকর খাবার বজায় রাখুন। ভারী মিষ্টি ও চিনি সীমিত করুন যাতে হজম সঠিক থাকে।",
+          "lucky_number": 8,
+          "lucky_color": "নেভি নীল",
+          "auspicious_time": "১২:১৫ PM - ০১:৪৫ PM",
+          "remedy": "কেউ দরকারে কালো তিল বা সরিষার তেল দান করুন।",
+          "ratings": {
+            "career": 4,
+            "finance": 5,
+            "love": 4,
+            "health": 4
+          }
+        },
+        "Kumbha": {
+          "summary": "মানসিক স্বচ্ছতা, ব্যক্তিগত আকর্ষণ ও পুনর্জীবিত আত্মবিশ্বাস আপনার দিনকে নির্ধারণ করবে।",
+          "moon_sign_position": "Kumbha",
+          "chandra_house": 1,
+          "transit_effect": "Positive",
+          "general": "চন্দ্র আপনার রাশিতে অবস্থান করলে আবেগিক স্বচ্ছতা, সৃজনশীল ঝলক ও তেজস্বী শক্তি বাড়ে। আত্মবিশ্বাসের সঙ্গে আপনার প্রকৃত ধারণা প্রকাশ করুন।",
+          "career": "ব্যক্তিগত উদ্যোগগুলো সহকর্মী ও ঊর্ধ্বতনদের প্রশংসা পাবে। আপনার পোর্টফোলিও পুনর্নবীকরণ বা নতুন ধারণা উপস্থাপনের জন্য আজ শুভ সময়।",
+          "finance": "বুদ্ধিমত্তাপূর্ণ ব্যক্তিগত বাজেটিং দক্ষতা আপনাকে দরকারি দক্ষতা উন্নয়নে বিনিয়োগের সুযোগ দেবে। আর্থিক অবস্থা আপনার নিয়ন্ত্রণে থাকবে।",
+          "relationships": "আপনার আকর্ষণীয় স্বভাব অন্যদের উষ্ণতা ও স্নেহ আকর্ষণ করবে। রোমান্টিক সঙ্গীর সঙ্গে আপনার আকাঙ্ক্ষা সম্পর্কে স্বচ্ছ থাকুন।",
+          "health": "শারীরিক সহনশীলতা ও মানসিক শীতলতা সুষম থাকবে। মনোযোগী শ্বাস-প্রশ্বাসের অনুশীলন চালিয়ে যান যাতে শক্তি উৎপাদনশীলভাবে ব্যবহার হয়।",
+          "lucky_number": 4,
+          "lucky_color": "ইলেকট্রিক নীল",
+          "auspicious_time": "১০:০০ AM - ১১:৩০ AM",
+          "remedy": "শনি বীজ মন্ত্র 'ওঁ শাম শনৈশচারায়া নমঃ' ২১ বার উচ্চারণ করুন।",
+          "ratings": {
+            "career": 5,
+            "finance": 4,
+            "love": 4,
+            "health": 5
+          }
+        },
+        "Meena": {
+          "summary": "অন্তর্মুখী ধ্যান, আধ্যাত্মিক প্রত্যাবর্তন ও বিশ্রামপূর্ণ শান্তি আপনার সমতা পুনরুদ্ধার করবে।",
+          "moon_sign_position": "Kumbha",
+          "chandra_house": 12,
+          "transit_effect": "Neutral",
+          "general": "চন্দ্র আপনার দ্বাদশ ঘরে অবস্থান করলে শান্ত ধ্যান ও আবেগিক নিরাময়ের স্থান তৈরি হয়। বাহ্যিক গোলমাল থেকে দূরে সরে আপনার অন্তর্দৃষ্টি পুনরুজ্জীবিত করুন।",
+          "career": "নিয়মিত কাজ ও পেছনের গবেষণা বাধা ছাড়াই চলবে। অফিসে বিতর্কে জড়িয়ে পড়া বা তাড়াহুড়োতে প্রতিশ্রুতি দেওয়া এড়িয়ে চলুন।",
+          "finance": "দাতব্য বা ভ্রমণ সংক্রান্ত ব্যয় সচেতনভাবে পরিচালনা করুন। অনুমানভিত্তিক বিনিয়োগ এড়িয়ে সংযত আর্থিক নীতি বজায় রাখুন।",
+          "relationships": "সহানুভূতিপূর্ণ বোঝাপড়া অপ্রয়োজনীয় আবেগিক সংঘাত রোধ করবে। একাকী সময়ে আধ্যাত্মিক অধ্যয়ন বা ধ্যান শান্তি দেবে।",
+          "health": "গুণগত ঘুমকে অগ্রাধিকার দিন যাতে শারীরিক ও মানসিক শক্তি পুনরুজ্জীবিত হয়। শোবার আগে শান্ত ধ্যান অশান্তি দূর করবে।",
+          "lucky_number": 3,
+          "lucky_color": "সাগর সবুজ",
+          "auspicious_time": "০৪:৩০ PM - ০৫:৪৫ PM",
+          "remedy": "বিষ্ণু সহস্রনাম বা 'ওঁ নমো ভগবতে বসুদেবায়া' ১০৮ বার উচ্চারণ করুন।",
+          "ratings": {
+            "career": 3,
+            "finance": 3,
+            "love": 3,
+            "health": 3
           }
         }
       }
