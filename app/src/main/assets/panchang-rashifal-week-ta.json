@@ -1,313 +1,17 @@
 {
   "metadata": {
-    "generated_at": "2026-12-16T21:21:55.424617+05:30",
+    "generated_at": "2026-12-17T17:11:21.532748+05:30",
     "language_code": "ta",
     "language_name": "Tamil",
     "timezone": "Asia/Kolkata",
     "reference_standard": "New Delhi / Central India (IST)",
     "ayanamsha": "Lahiri / Chitrapaksha",
     "coverage": {
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-17"
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-18"
     }
   },
   "days": {
-    "2026-12-16": {
-      "date": "2026-12-16",
-      "day_of_week": "Wednesday",
-      "day_of_week_sanskrit": "புதன்கிழமை",
-      "panchang": {
-        "tithi": {
-          "name": "சுக்ல அஷ்டமி",
-          "paksha": "சுக்ல",
-          "description": "துர்கா தேவியின் பாதுகாப்பு சக்திகளை அழைக்க, பக்தி, மன ஒழுக்கம் மற்றும் ஆன்மீக செயல்களில் பயனுள்ளதாகும்."
-        },
-        "nakshatra": {
-          "name": "உத்தர பத்ரபதா",
-          "ruler": "சனி",
-          "pada": 2,
-          "deity": "Ahirbudhnya"
-        },
-        "yoga": {
-          "name": "வஜ்ரா",
-          "nature": "கெட்ட"
-        },
-        "karana": {
-          "name": "பவா"
-        },
-        "calendar": {
-          "vikram_samvat": 2083,
-          "shaka_samvat": 1948,
-          "amanta_month": "மார்கஷிர்ஷா",
-          "purnimanta_month": "மார்கஷிர்ஷா",
-          "ayana": "Dakshinayana",
-          "ritu": "Hemanta"
-        },
-        "timings_ist": {
-          "sunrise": "07:07 AM",
-          "sunset": "05:27 PM",
-          "rahu_kaal": "12:17 PM to 01:35 PM",
-          "abhijit_muhurat": "11:56 AM to 12:38 PM",
-          "brahma_muhurta": "05:18 AM to 06:12 AM"
-        },
-        "moon_sign_today": "மீனம்",
-        "festival_or_vrat": "மாசிக துர்காஸ்தமி"
-      },
-      "rashifal": {
-        "Mesha": {
-          "summary": "உள் பார்வை மற்றும் ஒழுங்கான பட்ஜெட்டிங் செலவுகளை மென்மையாக நிர்வகிக்க உதவும்.",
-          "moon_sign_position": "Meena",
-          "chandra_house": 12,
-          "transit_effect": "Challenging",
-          "general": "சந்திரன் உங்கள் பன்னிரண்டாம் வீட்டில் இருப்பதால், உள்ளார்ந்த கவனத்தை அதிகரித்து, தேவையற்ற சமூக அழுத்தங்களை தவிர்க்கவும். தனிமை மற்றும் தியானம் சமீபத்திய தேர்வுகளில் தெளிவை வழங்கும்.",
-          "career": "பொறுப்புகளை மற்றவர்களுக்கு ஒப்படைத்து, வழக்கமான பணிகளில் அதிக சுமை உணர்வை தவிர்க்கவும். பின்னணியில் அமைதியாகப் பணியாற்றி உற்பத்தித்திறனை அதிகரிக்கவும்.",
-          "finance": "வெளிநாட்டு அல்லது ஊக முதலீடுகளில் செலவின் அவசரத்தை கவனிக்கவும். அவசியமான செலவுகளை முன்னுரிமை கொடுத்து, வரவிருக்கும் நிதி பொறுப்புகளை கவனமாக மதிப்பாய்வு செய்யவும்.",
-          "relationships": "உங்கள் துணையிடமிருந்து சிறிய அமைதியை உணர்ச்சி பிரிவாக தவறாக புரிந்துகொள்ள வேண்டாம். கருணையுடன் கேட்பது அநாவசியமான கவலைகளை நீக்கும்.",
-          "health": "மன அழுத்தத்தை குறைக்க சுவாச பயிற்சிகளை சேர்த்து, நல்ல உறக்கத்தை உறுதிப்படுத்தவும். நீண்ட நேர திரை பயன்பாட்டால் கண் சோர்வு வராமல் கவனிக்கவும்.",
-          "lucky_number": 9,
-          "lucky_color": "மஞ்சள்",
-          "auspicious_time": "02:30 PM to 04:00 PM",
-          "remedy": "காலை சூரியனுக்கு மஞ்சள் தூள் சேர்த்த நீரை அர்ப்பணிக்கவும்.",
-          "ratings": {
-            "career": 3,
-            "finance": 3,
-            "love": 3,
-            "health": 3
-          }
-        },
-        "Vrishabha": {
-          "summary": "சமூக தொடர்புகள் வாக்குறுதி வாய்ந்த வாய்ப்புகள் மற்றும் முக்கிய நிதி லாபங்களை கொண்டு வரும்.",
-          "moon_sign_position": "Meena",
-          "chandra_house": 11,
-          "transit_effect": "Positive",
-          "general": "பதினொன்றாம் வீட்டின் பயணம் உங்கள் ஆசைகளை ஊக்குவித்து, செல்வாக்கை விரிவாக்கும். உயிர்ப்பான சூழல் நீண்டகால இலக்குகளை நிறைவேற்ற உதவும்.",
-          "career": "ஒத்துழைப்பு முயற்சிகள் மற்றும் நெட்வொர்க்கிங் உடனடி நேர்மறை கருத்துக்களை தரும். உங்கள் ஒழுங்கு திறமை கூட்டறை கூட்டங்களில் பாராட்டப்படும்.",
-          "finance": "நிலுவை பணம் அல்லது எதிர்பாராத போனஸ் உங்கள் வங்கி இருப்பை அதிகரிக்கும். பாதுகாப்பான வழிகளில் புத்திசாலித்தனமான மீள்நிதி முதலீடு நிலைத்தன்மையை வலுப்படுத்தும்.",
-          "relationships": "நெகிழ்ச்சி மற்றும் பரஸ்பர மரியாதை நாளை முழுவதும் உங்கள் தனிப்பட்ட உறவுகளை உறுதிப்படுத்தும். நெருங்கிய நண்பர்களுடன் அர்த்தமுள்ள உரையாடல்கள் மனநிலையை உயர்த்தும்.",
-          "health": "உயர்ந்த உயிர்திறன் செயலில் ஈடுபட உதவும். சரியான நீர்ப்பானம் உடல் சக்தியை நிலைநிறுத்தும்.",
-          "lucky_number": 6,
-          "lucky_color": "வெள்ளி வெள்ளை",
-          "auspicious_time": "10:15 AM to 11:45 AM",
-          "remedy": "காலை 'ஓம் ஸுக்ராய நமஹ' 21 முறை ஜபிக்கவும்.",
-          "ratings": {
-            "career": 5,
-            "finance": 5,
-            "love": 4,
-            "health": 4
-          }
-        },
-        "Mithuna": {
-          "summary": "தொழில்முறை முயற்சிகள் முக்கியமான அங்கீகாரம் மற்றும் முன்னேற்றத்தை பெறும்.",
-          "moon_sign_position": "Meena",
-          "chandra_house": 10,
-          "transit_effect": "Positive",
-          "general": "சந்திரன் உங்கள் பத்தாம் வீட்டை செயல்படுத்தி, தலைமை திறன் மற்றும் பொது புகழை உயர்த்தும். நடைமுறை அணுகுமுறையைப் பின்பற்றி, நாளின் தொழில் வேகத்தை அதிகரிக்கவும்.",
-          "career": "மேலாளர்கள் உங்கள் பகுப்பாய்வு சிந்தனை மற்றும் கடினமான கடமைகளில் நிலையான உறுதிப்பாட்டை பாராட்டுவர். நீண்டகால வேலைநிறைவு தடைகளை தீர்க்க புதுமையான தீர்வுகளை முன்வைக்க சிறந்த நேரம்.",
-          "finance": "தொழில்முறை திறன் எதிர்கால உயர்வுகள் மற்றும் ஒப்பந்த வெற்றிகளை உருவாக்கும். வணிக நேரங்களில் ஆடம்பர பொருட்களுக்கு திடீரென செலவிட வேண்டாம்.",
-          "relationships": "நீண்ட வேலை நேரத்தை குடும்பத்துடன் தரமான நேரமாக சமநிலைப்படுத்தவும். ஒரு சிந்தனையுள்ள செய்தி உங்கள் அன்புக்குரியவர்களுக்கு உங்கள் நிலைத்துணை இருப்பை உறுதிப்படுத்தும்.",
-          "health": "முன்புறம் மற்றும் தோள்பட்டை நெருக்கத்தை கவனித்து, உட்காரும் போது உட்காரும் நிலையை சரி செய்யவும். குறுகிய நடைப்பயிற்சிகள் உடல் நெகிழ்வை மீட்டெடுக்க உதவும்.",
-          "lucky_number": 5,
-          "lucky_color": "எமரால்ட் பச்சை",
-          "auspicious_time": "09:00 AM to 10:30 AM",
-          "remedy": "மாடுக்கு பச்சை புல் அல்லது تازா பசலைக் கீரை கொடுக்கவும்.",
-          "ratings": {
-            "career": 5,
-            "finance": 4,
-            "love": 3,
-            "health": 4
-          }
-        },
-        "Karka": {
-          "summary": "உயர் கல்வி, ஆன்மீக தெளிவு மற்றும் புத்திசாலித்தனமான ஆலோசனை இன்று வெற்றியை ஈர்க்கும்.",
-          "moon_sign_position": "Meena",
-          "chandra_house": 9,
-          "transit_effect": "Positive",
-          "general": "சந்திரன் உங்கள் ஒன்பதாம் வீட்டை ஒளிர வைத்து, தத்துவ பார்வை மற்றும் உள்ளுணர்வை உயர்த்தும். உள் அமைதி உங்கள் முடிவுகளை நீதிமுறையுடன் வழிநடத்தும்.",
-          "career": "மென்டர்கள் அல்லது மூத்த ஆலோசகர்கள் எதிர்கால தொழில் பாதை குறித்து முக்கிய ஆலோசனைகளை வழங்குவர். தொலைதூர தொடர்புகள் அல்லது கல்வி திட்டங்கள் நம்பிக்கையுடன் முன்னேறும்.",
-          "finance": "நெறிமுறை மற்றும் ஒழுங்கான முறைகளால் நிதி வாய்ப்புகள் மேம்படும். சிறிய அளவில் தானம் அல்லது உயர்ந்த காரணங்களுக்கு நிதி ஒதுக்கவும்.",
-          "relationships": "பகிரப்பட்ட ஆன்மீக அல்லது அறிவுசார் செயல்கள் உங்கள் துணையுடன் உணர்ச்சி நெருக்கத்தை ஆழப்படுத்தும். குடும்ப மூத்தவர்கள் ஆசீர்வாதம் மற்றும் உறுதிப்பாட்டை வழங்குவர்.",
-          "health": "மனநிலை புத்துணர்ச்சி மற்றும் தினசரி அழுத்தங்களுக்கு எதிர்ப்பு அதிகம். மெல்லிய காலை யோகா உடல் மற்றும் பிராணை சமநிலைப்படுத்தும்.",
-          "lucky_number": 2,
-          "lucky_color": "முத்து வெள்ளை",
-          "auspicious_time": "07:30 AM to 08:45 AM",
-          "remedy": "சிவலிங்கத்திற்கு பால் மற்றும் நீரை கலக்கி அர்ப்பணிக்கவும்.",
-          "ratings": {
-            "career": 4,
-            "finance": 4,
-            "love": 5,
-            "health": 5
-          }
-        },
-        "Simha": {
-          "summary": "தொந்தரவு மற்றும் ஆழமான சிந்தனை மறைந்த சிக்கல்களை திறம்பட தீர்க்க உதவும்.",
-          "moon_sign_position": "Meena",
-          "chandra_house": 8,
-          "transit_effect": "Challenging",
-          "general": "எட்டாம் வீட்டில் சந்திரன் பேசுவதில் எச்சரிக்கையையும், எதிர்பாராத நிகழ்வுகளில் கட்டுப்பாட்டையும் வலியுறுத்தும். பொறுமை வளர்த்தால் மறைந்த உண்மைகளை கண்டறியலாம்.",
-          "career": "நிர்வாக அதிகாரிகள் அல்லது சக பணியாளர்களுடன் திடீர் மோதல்களை தவிர்க்கவும். கடந்த பணிகளை ஆய்வு செய்து, செயல்முறை முடிவுகளை முடிக்க கவனம் செலுத்தவும்.",
-          "finance": "ஆவணமற்ற முதலீடுகள் அல்லது கடன்களை தவிர்க்கவும். கூட்டுச் சொத்துகள் மற்றும் வரி விவரங்களை முறையாக மதிப்பாய்வு செய்யவும்.",
-          "relationships": "உணர்ச்சி விஷயங்களை மிகுந்த நுணுக்கம் மற்றும் கருணையுடன் அணுகவும். உங்கள் துணைக்கு உணர்ச்சி இடம் வழங்குவது தேவையற்ற மோதல்களைத் தடுக்கும்.",
-          "health": "இலகுவான, تازா தயாரிக்கப்பட்ட உணவுகளை எடுத்துக்கொண்டு ஜீரண சமநிலையை பாதுகாக்கவும். அதிக உழைப்பு தவிர்த்து, போதுமான மன ஓய்வை முன்னுரிமை கொடுக்கவும்.",
-          "lucky_number": 1,
-          "lucky_color": "தங்க மஞ்சள்",
-          "auspicious_time": "04:15 PM to 05:30 PM",
-          "remedy": "காயத்ரி மந்திரத்தை 11 முறை கிழக்கு நோக்கி ஜபிக்கவும்.",
-          "ratings": {
-            "career": 3,
-            "finance": 2,
-            "love": 3,
-            "health": 3
-          }
-        },
-        "Kanya": {
-          "summary": "ஒத்துழைப்பு மற்றும் துணை ஆதரவு உங்கள் தினசரி முயற்சிகளை வளப்படுத்தும்.",
-          "moon_sign_position": "Meena",
-          "chandra_house": 7,
-          "transit_effect": "Positive",
-          "general": "எழுதும் வீட்டின் பயணம் கூட்டணி, தூதர்தனம் மற்றும் பரஸ்பர நம்பிக்கையின் சக்தியை வலியுறுத்தும். கூட்டுப் பணிகள் தனித்தனியாகப் பணிபுரிவதை விட அதிக பயனளிக்கும்.",
-          "career": "ஒப்பந்தங்கள், பேச்சுவார்த்தைகள் மற்றும் வாடிக்கையாளர் கூட்டங்கள் பயனுள்ள ஒத்துழைப்புடன் முன்னேறும். சமநிலையான தொடர்பு நிலுவை வேறுபாடுகளை எளிதாக தீர்க்கும்.",
-          "finance": "வணிக ஒப்பந்தங்கள் நீண்டகால நிலையான வருவாயை தரும். அனைத்து கூட்டாண்மை பரிவர்த்தனைகளிலும் வெளிப்படைத்தன்மையை பேணி வளத்தை நிலைநிறுத்தவும்.",
-          "relationships": "திருமண வெப்பம் மற்றும் பரஸ்பர புரிதல் உண்மையான உரையாடல்களால் மலர்கிறது. தனிமனிதர்கள் மதிப்புகள் ஒத்தவரை சந்திக்கும் வாய்ப்பு உள்ளது.",
-          "health": "நீரை அதிகமாக குடித்து சிறுநீரக ஆரோக்கியத்தை பேணி கொள்ளவும். மாலை நேர நடைப்பயிற்சிகள் தினசரி சோர்வை குறைக்கும்.",
-          "lucky_number": 7,
-          "lucky_color": "ஒளி நீலம்",
-          "auspicious_time": "11:00 AM to 12:15 PM",
-          "remedy": "மாலை நேரம் லக்ஷ்மி அம்மாவுக்கு தூய நெய் தீபம் ஏற்றவும்.",
-          "ratings": {
-            "career": 4,
-            "finance": 4,
-            "love": 5,
-            "health": 4
-          }
-        },
-        "Tula": {
-          "summary": "முறைப்படுத்தப்பட்ட முயற்சி எதிர்ப்பை கடந்து, தெளிவான சாதனைகளை வழங்கும்.",
-          "moon_sign_position": "Meena",
-          "chandra_house": 6,
-          "transit_effect": "Neutral",
-          "general": "ஆறாம் வீட்டில் சந்திரன் உங்கள் பிரச்சனை தீர்க்கும் திறன் மற்றும் போட்டித் திறனை வலுப்படுத்தும். முறையான பொறுமை தினசரி சவால்களை வெற்றிகரமாக சமாளிக்கும்.",
-          "career": "வேலை இடத்தில் தடைகளை எளிதாக கடந்து, நிலுவை பணிகளை முடிக்க முடியும். விவரங்களுக்கு கவனம் செலுத்துவது குழு தலைவர்களின் பாராட்டை பெறும்.",
-          "finance": "கடன் மேலாண்மை மற்றும் பட்ஜெட் திட்டங்கள் தெளிவான, ஊக்கமளிக்கும் முடிவுகளை தரும். திடீர் கடன்களை தவிர்த்து, சேமிப்பு பழக்கத்தை கடைபிடிக்கவும்.",
-          "relationships": "சிறிய வீட்டு விஷயங்களில் petty வாதங்களை தவிர்க்கவும். பொறுமை பரஸ்பர அமைதியையும் குடும்ப சமநிலையையும் உறுதிப்படுத்தும்.",
-          "health": "ஜீரண நலனை கவனித்து, அதிக காரம் அல்லது எண்ணெய் உணவுகளை தவிர்க்கவும். முறையான உடல் நீட்டிப்புகள் மூட்டு கடினத்தைக் குறைக்கும்.",
-          "lucky_number": 6,
-          "lucky_color": "பாஸ்டல் பிங்க்",
-          "auspicious_time": "01:45 PM to 03:00 PM",
-          "remedy": "தேவையுள்ளவருக்கு உணவு அல்லது சூடான உடை வழங்கவும்.",
-          "ratings": {
-            "career": 4,
-            "finance": 3,
-            "love": 3,
-            "health": 3
-          }
-        },
-        "Vrischika": {
-          "summary": "சிருஷ்டி ஊக்கமும் உணர்ச்சி ஆழமும் உங்கள் அறிவுசார் வெளிப்பாடுகளை மேம்படுத்தும்.",
-          "moon_sign_position": "Meena",
-          "chandra_house": 5,
-          "transit_effect": "Positive",
-          "general": "ஐந்தாம் வீட்டின் பயணம் கலை கற்பனை, காதல் வெப்பம் மற்றும் ஆன்மீக பாசத்தை தூண்டுகிறது. படைப்பாற்றல் அல்லது கல்வி முயற்சிகளை மதிப்பிடும் போது உள்ளுணர்வை நம்பவும்.",
-          "career": "உங்கள் புதுமையான யோசனைகள் சக பணியாளர்கள் மற்றும் மென்டர்களால் வரவேற்கப்படும். கல்வி, மூலோபாயம் மற்றும் வடிவமைப்பு துறைகளில் படைப்பாற்றல் வெடிப்பு ஏற்படும்.",
-          "finance": "வலுவான அறிவு நீண்டகால லாபகரமான வாய்ப்புகளை கண்டறிய உதவும். ஊக முதலீடுகளில் எச்சரிக்கை, ஆனால் மூலோபாய திட்டமிடல் ஆதரிக்கப்படும்.",
-          "relationships": "காதல் உறவுகள் அன்பான செயல்கள் மற்றும் பகிரப்பட்ட மகிழ்ச்சியால் மலர்கிறது. குழந்தைகள் அல்லது இளைய உறவினர்களுடன் தரமான நேரம் மகிழ்ச்சியை தரும்.",
-          "health": "உயர்ந்த உயிர்திறன் செயலில் ஈடுபட உதவும். வெளிப்புற விளையாட்டுகள் மன தெளிவையும் உடல் சக்தியையும் மேம்படுத்தும்.",
-          "lucky_number": 3,
-          "lucky_color": "கோரல் சிவப்பு",
-          "auspicious_time": "08:15 AM to 09:45 AM",
-          "remedy": "ஹனுமான் சாலிசாவை ஒருமுறை முழுமையான மனதுடன் ஜபிக்கவும்.",
-          "ratings": {
-            "career": 4,
-            "finance": 4,
-            "love": 5,
-            "health": 4
-          }
-        },
-        "Dhanu": {
-          "summary": "குடும்ப அமைதி மற்றும் உணர்ச்சி நிலை உங்கள் இதயத்தை அமைதியாக்கும்.",
-          "moon_sign_position": "Meena",
-          "chandra_house": 4,
-          "transit_effect": "Neutral",
-          "general": "நான்காம் வீட்டின் பயணம் உங்கள் வீட்டை பராமரித்து, உள்ளார்ந்த அமைதியை வளர்க்க உதவும். வீட்டின் வசதிகளில் நிலைநிறுத்தம் வெளிப்புற தொழில் அழுத்தங்களை சமநிலைப்படுத்தும்.",
-          "career": "விரைவான தொழில் விரிவாக்கங்களைத் தொடங்குவதற்கு பதிலாக, நிலையான, முறையான செயல்பாட்டில் கவனம் செலுத்தவும். ஒழுங்குபடுத்தப்பட்ட பணியிடம் உற்பத்தித்திறனை அதிகரிக்கும்.",
-          "finance": "வீட்டு மேம்பாடு, சொத்து பராமரிப்பு அல்லது வசதிக்கான செலவுகள் குறிப்பிடப்படுகின்றன. பெரிய வீட்டு வாங்குதல்கள் தற்போதைய பட்ஜெட்டில் திட்டமிடப்பட வேண்டும்.",
-          "relationships": "தாய்மாதிரி அல்லது குடும்ப உறுப்பினர்களுடன் இதயப்பூர்வமான உரையாடல்கள் வெப்பத்தை தரும். வீட்டில் அமைதியான சூழல் உணர்ச்சி பிணைப்புகளை வலுப்படுத்தும்.",
-          "health": "குளிர் காற்றால் மிதமான மார்பு அடைப்பு அல்லது சீசன் இருமல் கவனிக்கவும். சூடான மூலிகை தேநீர் குடிப்பது நாளை முழுவதும் வசதியை வழங்கும்.",
-          "lucky_number": 3,
-          "lucky_color": "ஒளி மஞ்சள்",
-          "auspicious_time": "03:15 PM to 04:45 PM",
-          "remedy": "குளியல் பிறகு நெற்றியில் சுண்ணாம்பு (சந்தனம்) திலாக் போடவும்.",
-          "ratings": {
-            "career": 3,
-            "finance": 3,
-            "love": 4,
-            "health": 4
-          }
-        },
-        "Makara": {
-          "summary": "துணிச்சலான தொடர்பு மற்றும் சக்திவாய்ந்த நெட்வொர்க்கிங் முன்னேற்றமான வாய்ப்புகளை திறக்கும்.",
-          "moon_sign_position": "Meena",
-          "chandra_house": 3,
-          "transit_effect": "Positive",
-          "general": "சந்திரன் உங்கள் மூன்றாம் வீட்டில் இருப்பதால், உங்கள் நம்பிக்கை மற்றும் தொடர்பு திறன் பிரகாசமாகும். குறுகிய நோக்கமுள்ள பயணங்கள் மற்றும் செயலில் ஈடுபடும் முயற்சிகள் பயனளிக்கும்.",
-          "career": "பிரஸ்தாவனைகள், கடிதங்கள் மற்றும் தொழில்நுட்ப திட்டங்கள் சிறப்பாக முன்னேறும். உங்கள் முன்னோடி அணுகுமுறை இளைய சக பணியாளர்களை ஊக்குவிக்கும்.",
-          "finance": "குறுகிய கால ஒப்பந்தங்கள், எழுத்து பணிகள் அல்லது வர்த்தக செயல்பாடுகள் மூலம் நிதி லாபம் கிடைக்கும். நடைமுறை வள ஒதுக்கீடு உங்கள் சேமிப்பை வளர்த்துக் கொண்டிருக்கும்.",
-          "relationships": "சகோதரர்கள் மற்றும் நெருங்கிய அயலவர்கள் ஆதரவு பரிமாற்றங்களால் உறவுகள் வலுப்பெறும். உண்மையான உரையாடல்கள் கடந்த தவறுகளை எளிதாக தீர்க்கும்.",
-          "health": "நாளை முழுவதும் சக்தி மற்றும் மன விழிப்புணர்வு நிலைநிறுத்தப்படும். கழுத்து மற்றும் கை பயிற்சிகள் மேசை வேலை சோர்வை குறைக்கும்.",
-          "lucky_number": 8,
-          "lucky_color": "நேவி நீலம்",
-          "auspicious_time": "10:30 AM to 12:00 PM",
-          "remedy": "காலை பறவைகளுக்கு நனைத்த தானியங்கள் அல்லது பறவைக் குண்டுகள் கொடுக்கவும்.",
-          "ratings": {
-            "career": 5,
-            "finance": 4,
-            "love": 4,
-            "health": 4
-          }
-        },
-        "Kumbha": {
-          "summary": "விவேகமான நிதி மேலாண்மை மற்றும் இனிய பேச்சு குடும்ப செல்வத்தை மேம்படுத்தும்.",
-          "moon_sign_position": "Meena",
-          "chandra_house": 2,
-          "transit_effect": "Positive",
-          "general": "சந்திரன் உங்கள் இரண்டாம் வீட்டில் இருப்பதால், நிதி ஒழுங்கு, குடும்ப மதிப்புகள் மற்றும் அளவான பேச்சு முக்கியம். உங்கள் வார்த்தைகள் ஈர்க்கும் சக்தி கொண்டவை, மற்றவர்களை ஊக்குவிக்கும் நாள்.",
-          "career": "குழு விவாதங்களில் உங்கள் நடைமுறை உள்ளீடுகள் நிதி அல்லது செயல்முறை சிக்கல்களை தெளிவுபடுத்தும். தொடர்ச்சியான செயல்பாடு உங்கள் தொழில் நிலையை வலுப்படுத்தும்.",
-          "finance": "வருவாய் எதிர்பார்ப்புகளுக்கு இணங்க, புத்திசாலித்தனமான சேமிப்பு ஒருங்கிணைப்பு ஏற்படும். திடீர் சில்லறை செலவுகளை தவிர்த்து, நிதி அடித்தளத்தை வலுப்படுத்தவும்.",
-          "relationships": "குடும்ப ஒற்றுமை மகிழ்ச்சியான தருணங்கள் மற்றும் பரஸ்பர ஊக்குவிப்பால் மலர்கிறது. உங்கள் நயமான நடத்தை வீட்டில் உள்ள எந்தவொரு மோதலையும் தீர்க்கும்.",
-          "health": "கழுத்து உணர்வு மற்றும் பல் பராமரிப்பை கவனிக்கவும். வெதுவெதுப்பான நீரை குடித்து, மிகக் குளிர்ந்த பானங்களை தவிர்க்கவும்.",
-          "lucky_number": 4,
-          "lucky_color": "வான நீலம்",
-          "auspicious_time": "01:00 PM to 02:30 PM",
-          "remedy": "ருத்ரக்ஷா மாலா பயன்படுத்தி 'ஓம் நமஹ சிவாய' 108 முறை ஜபிக்கவும்.",
-          "ratings": {
-            "career": 4,
-            "finance": 5,
-            "love": 4,
-            "health": 4
-          }
-        },
-        "Meena": {
-          "summary": "சுயநம்பிக்கை, நாகரிகம் மற்றும் உள்ளுணர்வு ஞானம் உங்கள் செயல்களை அழகாக வழிநடத்தும்.",
-          "moon_sign_position": "Meena",
-          "chandra_house": 1,
-          "transit_effect": "Positive",
-          "general": "சந்திரன் உங்கள் லாக்னாவில் இருப்பதால், மன தெளிவு மற்றும் உணர்ச்சி சமநிலை மீண்டும் பெறப்படும். உங்கள் காந்தமான ஆற்றல் நேர்மறை தொடர்புகள் மற்றும் வாய்ப்புகளை ஈர்க்கும்.",
-          "career": "முக்கிய முயற்சிகளில் முன்னிலை எடுக்கவும், சக பணியாளர்கள் உங்கள் வழிகாட்டுதலை ஏற்றுக்கொள்வார்கள். நிர்வாக முடிவுகளில் உங்கள் முதிர்ந்த உணர்வை நம்பவும்.",
-          "finance": "நிதி தெளிவு தனிப்பட்ட முதலீட்டு இலக்குகளை அமைக்க உதவும். தனிநல வளர்ச்சி மற்றும் தொழில் மேம்பாட்டை ஆதரிக்கும் மிதமான செலவுகள் பயனளிக்கும்.",
-          "relationships": "நீங்கள் கருணையுடன் இருப்பதால், உங்கள் இருப்பு அன்புக்குரியவர்களுக்கு ஆறுதலாக இருக்கும். உண்மையான சுய வெளிப்பாடு உறவுகளை ஆழப்படுத்தும்.",
-          "health": "உடல் உயிர்திறன் மற்றும் மன அமைதி சிறப்பாக இணைகின்றன. அமைதியான தியானம் மொத்த நலத்தை மேம்படுத்தும்.",
-          "lucky_number": 3,
-          "lucky_color": "ஆழமான மஞ்சள்",
-          "auspicious_time": "09:30 AM to 11:00 AM",
-          "remedy": "மஞ்சள் அல்லது மஞ்சள் தூள் திலாக் போட்டு, மூத்தவர்களின் ஆசீர்வாதத்தை நாடவும்.",
-          "ratings": {
-            "career": 5,
-            "finance": 4,
-            "love": 5,
-            "health": 5
-          }
-        }
-      }
-    },
     "2026-12-17": {
       "date": "2026-12-17",
       "day_of_week": "Thursday",
@@ -600,6 +304,302 @@
             "finance": 4,
             "love": 5,
             "health": 4
+          }
+        }
+      }
+    },
+    "2026-12-18": {
+      "date": "2026-12-18",
+      "day_of_week": "Friday",
+      "day_of_week_sanskrit": "சுக்கிரவாரம்",
+      "panchang": {
+        "tithi": {
+          "name": "ஷுக்ல தஷாமி",
+          "paksha": "ஷுக்ல",
+          "description": "நல்ல செயல்கள், நிர்வாகப் பணிகள், ஆன்மீக விழாக்கள் மற்றும் சிறப்பான முயற்சிகளைத் தொடங்குவதற்கு ஏற்றது."
+        },
+        "nakshatra": {
+          "name": "ரேவதி",
+          "ruler": "புதன் (புதன்)",
+          "pada": 3,
+          "deity": "Pushan"
+        },
+        "yoga": {
+          "name": "வரியன்",
+          "nature": "அனுகூல"
+        },
+        "karana": {
+          "name": "தைதிலா"
+        },
+        "calendar": {
+          "vikram_samvat": 2083,
+          "shaka_samvat": 1948,
+          "amanta_month": "பௌஷம்",
+          "purnimanta_month": "பௌஷம்",
+          "ayana": "Dakshinayana",
+          "ritu": "Hemanta"
+        },
+        "timings_ist": {
+          "sunrise": "07:08 AM",
+          "sunset": "05:28 PM",
+          "rahu_kaal": "10:53 AM - 12:10 PM",
+          "abhijit_muhurat": "11:58 AM - 12:39 PM",
+          "brahma_muhurta": "05:19 AM - 06:13 AM"
+        },
+        "moon_sign_today": "மீனம்",
+        "festival_or_vrat": "சாதாரண நாள்"
+      },
+      "rashifal": {
+        "Mesha": {
+          "summary": "உள்நிலை புதுப்பிப்பு மற்றும் மூலோபாயத் தயாரிப்பில் கவனம் செலுத்துங்கள்; இன்றைய வெளிப்புறத் திடீர் நடவடிக்கைகளைத் தவிர்க்கவும்.",
+          "moon_sign_position": "Meena",
+          "chandra_house": 12,
+          "transit_effect": "Neutral",
+          "general": "சந்திரன் பன்னிரண்டாம் வீட்டில் இருப்பதால், அமைதியான சிந்தனை நீண்டகால பிரச்சினைகளுக்கு ஆழமான தெளிவை வழங்கும். குழப்பமான சூழல்களைத் தவிர்த்து, உங்கள் ஆன்மீக மற்றும் உடல் சக்தியை பாதுகாக்கவும்.",
+          "career": "நிலுவையிலுள்ள பின்னணி ஆய்வுகளை முடித்து, பொது பார்வையிலிருந்து விலகிய இடங்களில் ஆவணங்களை ஒழுங்குபடுத்துங்கள். கூட்டுப் பணிகளில் தூய்மையான நட்புணர்வு அவசியம்.",
+          "finance": "பெரிய ஊக முதலீடுகளைத் தவிர்த்து, பயண அல்லது மருத்துவ செலவுகளை கவனியுங்கள். இன்றைய புத்திசாலித்தனமான பட்ஜெட் சமநிலை நீண்டகால நிதி நிலைத்தன்மையை உறுதிப்படுத்தும்.",
+          "relationships": "உணர்ச்சி உணர்திறன் அதிகரித்துள்ளது; துணைக்கு இடம் கொடுத்து, கருணையுடன் கேளுங்கள். தனியாகக் கழிக்கும் நேரம் உள் சமநிலையை மீட்டெடுக்க உதவும்.",
+          "health": "முன்னுரிமை கொடுக்க வேண்டியது போதுமான உறக்கம் மற்றும் இரவு நேரம் திரை பயன்பாட்டை குறைப்பது. கால்கள் மற்றும் குதிகால் தசைகளை நெகிழ்வாக வைத்துக்கொள்ள மென்மையான நீட்டிப்பு அல்லது யோகா பயிற்சி செய்யுங்கள்.",
+          "lucky_number": 9,
+          "lucky_color": "சிகப்பு",
+          "auspicious_time": "02:00 PM - 03:30 PM",
+          "remedy": "'ஓம் நம சிவாய' 108 முறை ஜபித்து, ஓடும் நீரில் ஒரு சிறு அளவு கச்சா அரிசியை அர்ப்பணிக்கவும்.",
+          "ratings": {
+            "career": 3,
+            "finance": 3,
+            "love": 3,
+            "health": 3
+          }
+        },
+        "Vrishabha": {
+          "summary": "தொழில்முறை சாதனைகள் மகிழ்ச்சியான லாபங்களைத் தரும்; சமூக வலையமைப்பில் மதிப்புமிக்க தொடர்புகளை வலுப்படுத்தும்.",
+          "moon_sign_position": "Meena",
+          "chandra_house": 11,
+          "transit_effect": "Positive",
+          "general": "பதினொன்றாம் வீட்டின் பயணம் உற்சாகமான ஆற்றலைக் கொண்டு வந்து, சமீப காலங்களில் வளர்த்த கனவுகளை நிறைவேற்றும். உங்கள் இயல்பான அழகு வளமான கூட்டாளிகளை ஈர்க்கும்.",
+          "career": "குழு முயற்சிகளில் முதலீடு செய்தால் மேலாளர்களின் பாராட்டை பெறுவீர்கள். கூட்டுக் கூட்டத்தில் முன்மொழிந்த புதுமையான யோசனை புதிய வாய்ப்புகளைத் திறக்கும்.",
+          "finance": "முந்தைய முயற்சிகள் அல்லது எதிர்பாராத போனஸ்கள் மூலம் நிதி வாய்ப்புகள் நம்பிக்கையூட்டும். நீண்டகால முதலீட்டு திட்டங்களை அமைக்க இன்றைய நாள் ஏற்றது.",
+          "relationships": "நண்பர்கள் மற்றும் காதலர் இருவருடனும் சூடான நட்பு உறவுகள். உங்கள் மனமார்ந்த பாராட்டை வெளிப்படுத்தினால் உணர்ச்சி பிணைப்பு ஆழமாகும்.",
+          "health": "உங்கள் உயிர்திறன் முழு நாளும் உறுதியாக உள்ளது; மகிழ்ச்சியுடன் செயல்படுங்கள். போதுமான நீர்ப்பானம் குடித்து, சமநிலையான உணவுகளை உட்கொண்டு இந்த நிலையைப் பேணுங்கள்.",
+          "lucky_number": 6,
+          "lucky_color": "பாஸ்டல் பிங்க்",
+          "auspicious_time": "09:30 AM - 11:00 AM",
+          "remedy": "வெள்ளை மணம் மலர்கள் அல்லது சிறிய ஒரு கோப்பை பாலை லட்சுமி தேவிக்கு அர்ப்பணிக்கவும்.",
+          "ratings": {
+            "career": 5,
+            "finance": 5,
+            "love": 4,
+            "health": 4
+          }
+        },
+        "Mithuna": {
+          "summary": "நோக்கமுள்ள தலைமைத்துவம் மற்றும் தெளிவான வெளிப்பாடு தொழில்முறை அதிகாரத்தின் மையத்தில் உங்களை நிலைநிறுத்தும்.",
+          "moon_sign_position": "Meena",
+          "chandra_house": 10,
+          "transit_effect": "Positive",
+          "general": "சந்திரன் பத்தாவது வீட்டைச் செயல்படுத்துவதால், கடமை, சாதனை மற்றும் பொது நிலைமையில் கவனம் கூர்மையாகும். உங்கள் புத்திசாலித்தனமான நுண்ணறிவு மற்றும் மாற்றத்திறனை நிஜமான சாதனைகளாக மாற்றுங்கள்.",
+          "career": "மேலாளர்கள் உங்கள் கட்டமைக்கப்பட்ட முன்மொழிவுகள் மற்றும் முன்முயற்சி அணுகுமுறையை மதிப்பிடுவார்கள். மூத்த பங்குதாரர்களுக்கு உங்கள் படைப்பாற்றல் தீர்வுகளை வழங்க இது சிறந்த நேரம்.",
+          "finance": "தொழில்முறை புகழ் எதிர்கால நிதி வளர்ச்சிக்கான ஊக்கியாகும். மதிய நேரத்தில் திடீர் வாங்குதல்களைத் தவிர்த்து, வணிக ஒப்பந்தங்களை கவனமாகப் பரிசீலிக்கவும்.",
+          "relationships": "அதிக வேலைப்பளுவை குடும்ப உறுப்பினர்களின் அன்புடன் சமநிலைப்படுத்துங்கள். ஒரு விரைவான உறுதிப்படுத்தும் செய்தி உங்கள் துணைக்கு மதிப்பை உணர்த்தும்.",
+          "health": "மேசை வேலை செய்யும் போது நல்ல உட்காரும் நிலையைப் பேணி, தோள்களில் அழுத்தம் வராமல் கவனியுங்கள். இடைவேளைகளில் சிறிய நடைப்பயிற்சிகள் மனதை விழிப்புடன், ஓய்வாக வைத்திருக்கும்.",
+          "lucky_number": 5,
+          "lucky_color": "எமரால்ட் பச்சை",
+          "auspicious_time": "11:30 AM - 01:00 PM",
+          "remedy": "காலை காலையில் ஒரு மாடு பச்சை புல் அல்லது تازா பசலைக் கீரை கொடுக்கவும்.",
+          "ratings": {
+            "career": 5,
+            "finance": 4,
+            "love": 3,
+            "health": 4
+          }
+        },
+        "Karka": {
+          "summary": "A wave of divine grace and philosophical insight broadens your horizon and clears away doubts.",
+          "moon_sign_position": "Meena",
+          "chandra_house": 9,
+          "transit_effect": "Positive",
+          "general": "Your sign ruler shines brightly in the auspicious ninth house, blessing you with fortunate breakthroughs. Engage in educational pursuits, spiritual study, or broad-minded cultural discussions.",
+          "career": "Mentors and experienced colleagues offer guidance that accelerates your ongoing projects. Creative inspiration flows effortlessly, enabling you to solve previously stubborn roadblocks.",
+          "finance": "Favorable fortune supports strategic planning, charitable donations, and debt clearance. Wisdom gained from past financial lessons prevents unnecessary monetary expenditures.",
+          "relationships": "A shared spiritual or intellectual interest brings sweet harmony to romantic dialogues. Single natives may connect meaningfully with someone from a different cultural background.",
+          "health": "Mental tranquility translates into radiant physical wellness and steady energy levels. Dedicate a few moments to pranayama or quiet meditation during sunset.",
+          "lucky_number": 2,
+          "lucky_color": "Pearl White",
+          "auspicious_time": "08:00 AM - 09:30 AM",
+          "remedy": "Apply a chandan (sandalwood) tilak on your forehead after morning prayers.",
+          "ratings": {
+            "career": 4,
+            "finance": 4,
+            "love": 5,
+            "health": 5
+          }
+        },
+        "Simha": {
+          "summary": "Transform subtle challenges into profound wisdom by maintaining steady focus and patience.",
+          "moon_sign_position": "Meena",
+          "chandra_house": 8,
+          "transit_effect": "Challenging",
+          "general": "The eighth house lunar transit invites you to transcend sudden emotional currents through deliberate calm. Avoid reacting impulsively to hearsay and maintain a grounded perspective on ongoing developments.",
+          "career": "Navigate complex workplace politics by staying entirely neutral and honoring established procedures. Patient persistence will resolve technical obstacles far better than rushed interventions.",
+          "finance": "Exercise caution regarding shared assets, joint accounts, and tax-related documentation. Postpone major financial commitments until you have vetted every clause meticulously.",
+          "relationships": "Give partners space to express vulnerable feelings without offering unsolicited criticism. Authentic emotional honesty will dissolve lingering walls of distance.",
+          "health": "Guard against digestive sluggishness by choosing light, warm, and freshly cooked food. Adequate water intake and gentle breathing exercises will ease nervous tension.",
+          "lucky_number": 1,
+          "lucky_color": "Golden Yellow",
+          "auspicious_time": "03:30 PM - 05:00 PM",
+          "remedy": "Offer water mixed with red flowers to Surya Dev and chant the Gayatri Mantra.",
+          "ratings": {
+            "career": 3,
+            "finance": 3,
+            "love": 3,
+            "health": 3
+          }
+        },
+        "Kanya": {
+          "summary": "Collaborative harmony and mutual understanding elevate your professional and personal partnerships.",
+          "moon_sign_position": "Meena",
+          "chandra_house": 7,
+          "transit_effect": "Positive",
+          "general": "With the Moon influencing your seventh house, balanced compromise and empathy become your greatest strengths. Engaging transparently with partners will unlock reciprocal support and mutual respect.",
+          "career": "Negotiations, client meetings, and joint ventures progress under encouraging celestial alignment. Your attention to detail complements your partner's visionary outlook beautifully.",
+          "finance": "Commercial agreements and shared investments show promising indicators of future profitability. Keep financial transactions documented clearly to avoid future ambiguities.",
+          "relationships": "Romantic warmth deepens through honest, heart-to-heart sharing and shared evening activities. Unmarried natives may receive uplifting communications regarding matrimonial prospects.",
+          "health": "Balance physical activity with restful recreation to maintain consistent stamina. Pay attention to kidney health by drinking sufficient warm water throughout the day.",
+          "lucky_number": 7,
+          "lucky_color": "Sky Blue",
+          "auspicious_time": "04:00 PM - 05:30 PM",
+          "remedy": "Donate green lentils (moong dal) or food to a needy student.",
+          "ratings": {
+            "career": 4,
+            "finance": 4,
+            "love": 5,
+            "health": 4
+          }
+        },
+        "Tula": {
+          "summary": "Methodical discipline and systematic effort empower you to master deadlines and overcome obstacles.",
+          "moon_sign_position": "Meena",
+          "chandra_house": 6,
+          "transit_effect": "Positive",
+          "general": "The transit through your sixth house grants practical determination and resilience against workplace friction. Your pragmatic problem-solving attitude will turn complex tasks into smooth victories.",
+          "career": "You will outshine competitors through steady competence and impeccable work ethics. Tackle backlog tasks today, as your organizational abilities are operating at peak efficiency.",
+          "finance": "Financial discipline pays off as you streamline recurring expenses and eliminate waste. It is a favorable day to formulate practical repayment plans for existing debts.",
+          "relationships": "Avoid petty disputes over minor domestic chores by displaying patience and grace. Practical assistance rendered to loved ones speaks louder than grand declarations.",
+          "health": "Focus on gut health and immune support by avoiding stale or overly spicy food. Incorporating a brisk morning walk will significantly boost your daily stamina.",
+          "lucky_number": 6,
+          "lucky_color": "Silver White",
+          "auspicious_time": "01:30 PM - 03:00 PM",
+          "remedy": "Light a ghee lamp in front of Goddess Durga and recite the Argala Stotram.",
+          "ratings": {
+            "career": 4,
+            "finance": 4,
+            "love": 3,
+            "health": 3
+          }
+        },
+        "Vrischika": {
+          "summary": "Creative inspiration and joyful self-expression inspire both romantic delight and intellectual triumph.",
+          "moon_sign_position": "Meena",
+          "chandra_house": 5,
+          "transit_effect": "Positive",
+          "general": "The fifth house Moon enlivens your imagination, emotional intuition, and capacity for joy. Trust your creative instincts, as innovative thoughts will blossom into productive endeavors.",
+          "career": "Artistic projects, educational initiatives, and strategic problem-solving thrive under this transit. Your confident presentations will captivate your team and earn spontaneous admiration.",
+          "finance": "Calculated investments backed by sound research yield encouraging prospects. Avoid speculative gambles based merely on excitement or casual tips from peers.",
+          "relationships": "Romance flourishes with playful dialogue, warmth, and spontaneous gestures of affection. Meaningful bonding with children or young relatives brings profound emotional joy.",
+          "health": "Vitality is elevated, leaving you energetic and eager to embrace dynamic pursuits. Engage in an enjoyable hobby or recreational sport to recharge your spirit.",
+          "lucky_number": 3,
+          "lucky_color": "Deep Saffron",
+          "auspicious_time": "10:00 AM - 11:30 AM",
+          "remedy": "Chant the Brihaspati mantra 'Om Gram Greem Graum Sah Gurave Namah' 19 times.",
+          "ratings": {
+            "career": 4,
+            "finance": 4,
+            "love": 5,
+            "health": 5
+          }
+        },
+        "Dhanu": {
+          "summary": "Cultivate domestic serenity and ground your aspirations within the soothing comfort of home.",
+          "moon_sign_position": "Meena",
+          "chandra_house": 4,
+          "transit_effect": "Neutral",
+          "general": "With the Moon inhabiting your fourth house, inner peace and emotional anchoring become essential priorities. Spending unhurried time at home will refresh your spirit and restore emotional clarity.",
+          "career": "Handle professional duties from a calm, grounded space without rushing decisions prematurely. Fostering harmonious ties with colleagues creates a pleasant and cooperative workspace.",
+          "finance": "Expenditures related to home improvement, property upkeep, or family comfort may arise. Ensure that any property-related agreements are cross-verified by qualified experts.",
+          "relationships": "Heartwarming interactions with your mother or maternal elders will offer soothing comfort. Open your heart to your partner to resolve domestic concerns constructively.",
+          "health": "Attend to chest comfort and practice deep breathing exercises in fresh air. Avoid heavy meals late in the evening to ensure peaceful and restful sleep.",
+          "lucky_number": 3,
+          "lucky_color": "Bright Yellow",
+          "auspicious_time": "12:30 PM - 02:00 PM",
+          "remedy": "Offer yellow flowers to Lord Vishnu and seek the blessings of maternal elders.",
+          "ratings": {
+            "career": 3,
+            "finance": 3,
+            "love": 4,
+            "health": 4
+          }
+        },
+        "Makara": {
+          "summary": "Courageous initiative and persuasive communication unlock exciting paths for personal growth.",
+          "moon_sign_position": "Meena",
+          "chandra_house": 3,
+          "transit_effect": "Positive",
+          "general": "The third house Moon activates your enterprise, communicative agility, and adventurous resolve. Short journeys and focused correspondence will yield productive outcomes throughout the day.",
+          "career": "Your clear instructions and persuasive skills motivate colleagues to work toward shared goals. This is an excellent time for marketing, writing, coding, and finalizing presentations.",
+          "finance": "Modest short-term ventures show encouraging results when managed with pragmatic caution. Prudent resourcefulness allows you to optimize costs without sacrificing quality.",
+          "relationships": "Enjoyable conversations with siblings and neighbors will lift your spirits immensely. Expressing your thoughts transparently will strengthen trust within your relationship.",
+          "health": "Physical endurance remains steady, supporting active schedules and frequent commutes. Incorporate gentle arm and neck stretches to release subtle muscular stiffness.",
+          "lucky_number": 8,
+          "lucky_color": "Navy Blue",
+          "auspicious_time": "08:30 AM - 10:00 AM",
+          "remedy": "Feed soaked black grams or biscuits to stray dogs with compassionate intent.",
+          "ratings": {
+            "career": 5,
+            "finance": 4,
+            "love": 4,
+            "health": 4
+          }
+        },
+        "Kumbha": {
+          "summary": "Financial discernment and courteous communication build enduring security and family accord.",
+          "moon_sign_position": "Meena",
+          "chandra_house": 2,
+          "transit_effect": "Positive",
+          "general": "The second house transit highlights asset accumulation, value alignment, and harmonious family speech. Your calm demeanor will facilitate constructive discussions on shared resources.",
+          "career": "Your practical inputs on budgeting and resource deployment will be appreciated by team leaders. Deliver your views with polite authority to win unanimous professional support.",
+          "finance": "Favorable indications point to steady income growth and opportunities to boost personal savings. Thoughtfully review long-term fiscal plans and avoid unnecessary luxuries.",
+          "relationships": "A sweet and considerate tone will soothe any minor domestic friction with family members. A shared family meal in the evening will foster unity and joyful bonding.",
+          "health": "Pay mindful attention to your throat and vocal cords by sipping warm herbal water. Balanced nutrition and moderation in sweets will maintain your vitality.",
+          "lucky_number": 4,
+          "lucky_color": "Electric Blue",
+          "auspicious_time": "02:30 PM - 04:00 PM",
+          "remedy": "Recite the Hanuman Chalisa once in the evening for mental fortitude.",
+          "ratings": {
+            "career": 4,
+            "finance": 5,
+            "love": 4,
+            "health": 4
+          }
+        },
+        "Meena": {
+          "summary": "Radiant intuition and personal charisma allow you to steer the day toward meaningful success.",
+          "moon_sign_position": "Meena",
+          "chandra_house": 1,
+          "transit_effect": "Positive",
+          "general": "With the Moon traversing your first house, your intuitive faculties and emotional presence are deeply magnified. People will naturally look to you for empathetic leadership and inspiring vision.",
+          "career": "Take the initiative on projects that require imaginative flair and human connection. Your holistic understanding of complex tasks will impress clients and peers alike.",
+          "finance": "Trust your gut instincts while reviewing financial opportunities, but verify all fine print. Spending on self-development or health-enhancing items will prove worthwhile.",
+          "relationships": "Your gentle magnetism makes your romantic companionship extraordinarily fulfilling today. Share your dreams openly with your partner to deepen mutual tenderness.",
+          "health": "Mental clarity and bodily vitality harmonize, bringing a refreshing sense of wellbeing. Dedicate time to a peaceful walk in nature to stay emotionally grounded.",
+          "lucky_number": 3,
+          "lucky_color": "Sea Green",
+          "auspicious_time": "07:30 AM - 09:00 AM",
+          "remedy": "Apply a saffron or turmeric tilak and express gratitude to your teachers.",
+          "ratings": {
+            "career": 5,
+            "finance": 4,
+            "love": 5,
+            "health": 5
           }
         }
       }
