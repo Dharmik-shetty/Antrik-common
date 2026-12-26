@@ -1,314 +1,17 @@
 {
   "metadata": {
-    "generated_at": "2026-12-25T17:51:04.491331+05:30",
+    "generated_at": "2026-12-26T17:11:33.171528+05:30",
     "language_code": "en",
     "language_name": "English",
     "timezone": "Asia/Kolkata",
     "reference_standard": "New Delhi / Central India (IST)",
     "ayanamsha": "Lahiri / Chitrapaksha",
     "coverage": {
-      "start_date": "2026-12-25",
-      "end_date": "2026-12-26"
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-27"
     }
   },
   "days": {
-    "2026-12-25": {
-      "date": "2026-12-25",
-      "day_of_week": "Friday",
-      "day_of_week_sanskrit": "Shukravara",
-      "panchang": {
-        "tithi": {
-          "name": "Dwitiya",
-          "paksha": "Krishna",
-          "description": "Auspicious for establishing steady routines, architecture, and embarking on productive social ventures."
-        },
-        "nakshatra": {
-          "name": "Punarvasu",
-          "ruler": "Guru (Jupiter)",
-          "pada": 2,
-          "deity": "Aditi"
-        },
-        "yoga": {
-          "name": "Indra",
-          "nature": "Benefic"
-        },
-        "karana": {
-          "name": "Taitila",
-          "nature": "Benefic"
-        },
-        "calendar": {
-          "vikram_samvat": 2083,
-          "shaka_samvat": 1948,
-          "amanta_month": "Pausha",
-          "purnimanta_month": "Magha",
-          "ayana": "Dakshinayana",
-          "ritu": "Hemanta"
-        },
-        "timings_ist": {
-          "sunrise": "07:12 AM",
-          "sunset": "05:31 PM",
-          "rahu_kaal": "10:55 AM - 12:12 PM",
-          "abhijit_muhurat": "12:00 PM - 12:42 PM",
-          "brahma_muhurta": "05:24 AM - 06:18 AM"
-        },
-        "moon_sign_today": "Mithuna (Gemini)",
-        "festival_or_vrat": "Regular day"
-      },
-      "rashifal": {
-        "Mesha": {
-          "summary": "High vitality and sharp communication empower your creative and collaborative initiatives today.",
-          "moon_sign_position": "Mithuna (3rd House from Mesha)",
-          "chandra_house": 3,
-          "transit_effect": "Positive",
-          "general": "The Moon activating your third house elevates your courage, sociability, and enterprise. You will find joy in connecting with peers, neighbors, and close confidants.",
-          "career": "Your ideas will be persuasive, making this an ideal day for presentations and negotiations. Collaborative projects progress smoothly as team members appreciate your proactive initiative.",
-          "finance": "Short-distance travels or commercial transactions are likely to yield immediate modest gains. Avoid impulse purchases during casual outings to preserve your surplus.",
-          "relationships": "Sibling bonds bring comfort and heartfelt conversations that clear prior misunderstandings. Romantic partners will appreciate your lively, playful, and expressive mood.",
-          "health": "Your energy is buoyant, though slight strain in the shoulders or arms is possible. Maintain good posture and incorporate mild upper-body stretching.",
-          "lucky_number": 9,
-          "lucky_color": "Coral Red",
-          "auspicious_time": "09:00 AM - 10:30 AM",
-          "remedy": "Chant the Hanuman Chalisa or offer red flowers at a temple.",
-          "ratings": {
-            "career": 4,
-            "finance": 4,
-            "love": 4,
-            "health": 4
-          }
-        },
-        "Vrishabha": {
-          "summary": "Financial discernment and heartwarming family interactions highlight an enriching day.",
-          "moon_sign_position": "Mithuna (2nd House from Vrishabha)",
-          "chandra_house": 2,
-          "transit_effect": "Positive",
-          "general": "With the Moon transiting your second house, your focus shifts toward family values and asset security. Your graceful communication brings harmony to all domestic settings.",
-          "career": "Professional dialogue goes in your favor, especially when negotiating contract terms or budgets. Your grounded outlook helps you solve complex administrative roadblocks with poise.",
-          "finance": "A favorable day for reviewing family investments and building emergency savings. Prudence will guide you away from speculative and unnecessary expenses.",
-          "relationships": "Sweetness in your speech deepens affection with your spouse or romantic interest. Sharing a festive family meal creates comforting, lasting memories.",
-          "health": "Pay attention to your dietary intake and stay well-hydrated to soothe your throat. Avoid excessively oily or sugary festive treats.",
-          "lucky_number": 6,
-          "lucky_color": "Silvery White",
-          "auspicious_time": "02:00 PM - 03:30 PM",
-          "remedy": "Apply a subtle fragrance of sandalwood or white rose before stepping out.",
-          "ratings": {
-            "career": 4,
-            "finance": 5,
-            "love": 4,
-            "health": 4
-          }
-        },
-        "Mithuna": {
-          "summary": "Emotional clarity, charm, and renewed inspiration center on you as the Moon graces your sign.",
-          "moon_sign_position": "Mithuna (1st House from Mithuna)",
-          "chandra_house": 1,
-          "transit_effect": "Positive",
-          "general": "The Moon in your lagna bestows personal radiance, intellectual agility, and mental peace. People naturally gravitate toward your uplifting presence and thoughtful words.",
-          "career": "Leadership comes effortlessly today as you articulate visions that inspire colleagues. Independent assignments thrive under your enhanced focus and imaginative spark.",
-          "finance": "Financial prospects remain steady with unexpected opportunities for modest supplementary income. Direct your resources toward personal development or wellness tools.",
-          "relationships": "You are deeply attuned to the emotional needs of those around you, fostering mutual warmth. An honest, heartfelt conversation will bring you and your partner closer.",
-          "health": "Your vitality is elevated, though mental overactivity might make winding down difficult. Practice gentle pranayama before bed to ensure deep, restorative rest.",
-          "lucky_number": 5,
-          "lucky_color": "Emerald Green",
-          "auspicious_time": "11:00 AM - 12:30 PM",
-          "remedy": "Water a Tulsi plant and recite 'Om Namo Bhagavate Vasudevaya' 11 times.",
-          "ratings": {
-            "career": 5,
-            "finance": 4,
-            "love": 5,
-            "health": 4
-          }
-        },
-        "Karka": {
-          "summary": "Gentle introspection and spiritual recharge help you release stress and restore balance.",
-          "moon_sign_position": "Mithuna (12th House from Karka)",
-          "chandra_house": 12,
-          "transit_effect": "Challenging",
-          "general": "The Moon in your twelfth house invites you to step back from the chaos and prioritize peaceful solitude. Treating yourself with kindness and taking quiet reflective breaks will work wonders.",
-          "career": "Keep a low profile at work and avoid entering debates or high-stakes confrontations. Focus on completing backend research, archival tasks, or solitary assignments.",
-          "finance": "Expenses related to philanthropy, travel, or wellness may emerge unexpectedly. Stick firmly to a predetermined budget to avoid buyer's remorse.",
-          "relationships": "You may crave quiet moments rather than loud gatherings, which your loved ones will understand if communicated softly. Deep emotional bonds are nurtured through silent companionship.",
-          "health": "Rest is essential today to counter fatigue and eye strain from screen exposure. Ensure at least seven to eight hours of undisturbed sleep tonight.",
-          "lucky_number": 2,
-          "lucky_color": "Pearl White",
-          "auspicious_time": "06:00 PM - 07:30 PM",
-          "remedy": "Offer pure milk mixed with a pinch of sugar to a Shiva Lingam or meditate on Lord Shiva.",
-          "ratings": {
-            "career": 3,
-            "finance": 3,
-            "love": 3,
-            "health": 3
-          }
-        },
-        "Simha": {
-          "summary": "Social celebrations and professional gains make this a bright and rewarding day.",
-          "moon_sign_position": "Mithuna (11th House from Simha)",
-          "chandra_house": 11,
-          "transit_effect": "Positive",
-          "general": "Transiting your eleventh house, the Moon activates friendship circles, aspirations, and celebration. Your optimistic outlook attracts supportive mentors and delightful social invites.",
-          "career": "Networking opportunities abound, opening doors to influential collaborations in the coming year. Team goals are achieved with collective enthusiasm and mutual respect.",
-          "finance": "Previous investments or pending incentives may materialize, giving your cash flow a welcome boost. It is a fortunate time for mapping out your 2027 financial targets.",
-          "relationships": "Camaraderie thrives as you connect with cherished friends and celebrate shared victories. In romance, lightness of heart and laughter erase any lingering doubts.",
-          "health": "Your energy remains vibrant throughout the day, supported by cheerful interactions. Stay mindful of your calves and ankles during extended standing or walking.",
-          "lucky_number": 1,
-          "lucky_color": "Golden Yellow",
-          "auspicious_time": "08:30 AM - 10:00 AM",
-          "remedy": "Offer Arghya (water) with a pinch of kumkum to Surya Deva in the morning.",
-          "ratings": {
-            "career": 5,
-            "finance": 5,
-            "love": 4,
-            "health": 5
-          }
-        },
-        "Kanya": {
-          "summary": "Professional accomplishments and public respect highlight a productive, focused day.",
-          "moon_sign_position": "Mithuna (10th House from Kanya)",
-          "chandra_house": 10,
-          "transit_effect": "Positive",
-          "general": "The Moon in your tenth house casts a bright light on your duty, authority, and public reputation. Your organized approach ensures that complex obligations are completed flawlessly.",
-          "career": "Supervisors and stakeholders will acknowledge your dedication, expertise, and precision. You might be entrusted with leading a prominent new initiative.",
-          "finance": "Professional competence leads to steady financial growth and potential recognition of merit. Avoid impulsive retail therapy as a reward; choose practical investments instead.",
-          "relationships": "Balancing professional duty with family presence will require conscious effort today. A short, affectionate check-in with your partner will keep romance reassuringly strong.",
-          "health": "Mental satisfaction keeps fatigue at bay, though your knees and back need care. Take short walking breaks between long stretches at your desk.",
-          "lucky_number": 5,
-          "lucky_color": "Mint Green",
-          "auspicious_time": "03:00 PM - 04:30 PM",
-          "remedy": "Feed green grass or fresh spinach to a cow or chant 'Om Budhaya Namaha'.",
-          "ratings": {
-            "career": 5,
-            "finance": 4,
-            "love": 3,
-            "health": 4
-          }
-        },
-        "Tula": {
-          "summary": "Fortune smiles on your ethical vision, philosophical pursuits, and long-distance ventures.",
-          "moon_sign_position": "Mithuna (9th House from Tula)",
-          "chandra_house": 9,
-          "transit_effect": "Positive",
-          "general": "With the Moon gracing your ninth house of Bhagya, optimism and spiritual serenity permeate your day. You will feel drawn to higher learning, cultural events, and philosophical contemplation.",
-          "career": "Long-range plans and international or distant communications receive exceptional astral backing. Your wise perspective resolves an ongoing team dispute gracefully.",
-          "finance": "Financial prospects look promising, especially regarding travel plans or educational investments. Fortuitous developments may resolve an old pending legal or financial matter.",
-          "relationships": "Shared philosophical or cultural interests draw you and your partner into intimate bonding. Seeking blessings from elders or spiritual mentors brings peace to your heart.",
-          "health": "Your general health is sound, buoyed by inner calmness and positive thinking. Light outdoor recreation or a nature walk will revitalize your spirit.",
-          "lucky_number": 6,
-          "lucky_color": "Sky Blue",
-          "auspicious_time": "01:30 PM - 03:00 PM",
-          "remedy": "Donate white grains or sweets to the needy or light a ghee lamp at home.",
-          "ratings": {
-            "career": 4,
-            "finance": 4,
-            "love": 5,
-            "health": 5
-          }
-        },
-        "Vrischika": {
-          "summary": "Exercise patience, avoid speculative risks, and transform inner tension into mindful awareness.",
-          "moon_sign_position": "Mithuna (8th House from Vrischika)",
-          "chandra_house": 8,
-          "transit_effect": "Challenging",
-          "general": "Ashtama Chandra warrants caution, emotional poise, and avoidance of sudden confrontations. Channeling your intense mental focus into research, spiritual study, or healing practices will prove rewarding.",
-          "career": "Expect subtle shifts in workplace dynamics and verify all data twice before submission. Avoid office politics and keep your professional documentation strictly transparent.",
-          "finance": "Refrain from taking out new loans, lending money, or signing speculative agreements today. Review insurance policies and joint financial commitments with a clear head.",
-          "relationships": "Emotional sensitivity runs high; resist the urge to overanalyze your partner's words. Open, non-judgmental dialogue prevents unnecessary misunderstandings.",
-          "health": "Guard against digestive discomfort and avoid heavy, unhygienic foods. Practicing deep breathing or meditation will soothe an overactive nervous system.",
-          "lucky_number": 9,
-          "lucky_color": "Maroon",
-          "auspicious_time": "04:30 PM - 05:30 PM",
-          "remedy": "Chant the Maha Mrityunjaya Mantra 11 times and drink water from a copper vessel.",
-          "ratings": {
-            "career": 3,
-            "finance": 2,
-            "love": 3,
-            "health": 3
-          }
-        },
-        "Dhanu": {
-          "summary": "Harmonious partnerships and delightful social synergy enrich your professional and personal life.",
-          "moon_sign_position": "Mithuna (7th House from Dhanu)",
-          "chandra_house": 7,
-          "transit_effect": "Positive",
-          "general": "The Moon illuminating your seventh house highlights mutual understanding, alliances, and companionship. Your warmth and inclusive manner make one-on-one engagements exceptionally productive.",
-          "career": "Collaborative business ventures make meaningful strides under today's diplomatic stars. Client interactions and partnership negotiations progress toward mutually beneficial agreements.",
-          "finance": "Joint financial ventures or spousal assets indicate positive growth. Prudent agreements forged today promise sustained rewards over the coming months.",
-          "relationships": "Marital and romantic bliss is highlighted; plan a romantic dinner or a thoughtful gesture for your partner. Singles may connect with someone who shares their core principles.",
-          "health": "Vitality is balanced, though balancing social activities with proper hydration is necessary. Keep your kidneys and lower back supported with ergonomic seating.",
-          "lucky_number": 3,
-          "lucky_color": "Saffron Yellow",
-          "auspicious_time": "10:00 AM - 11:30 AM",
-          "remedy": "Apply a saffron or turmeric tilak on your forehead after your morning bath.",
-          "ratings": {
-            "career": 4,
-            "finance": 4,
-            "love": 5,
-            "health": 4
-          }
-        },
-        "Makara": {
-          "summary": "Tackle routine challenges with disciplined precision to emerge victorious over daily obstacles.",
-          "moon_sign_position": "Mithuna (6th House from Makara)",
-          "chandra_house": 6,
-          "transit_effect": "Positive",
-          "general": "The Moon in your sixth house empowers you to conquer pending backlogs, debts, and competitive challenges. Your pragmatic resolve and focus will turn potential hurdles into stepping stones.",
-          "career": "Efficiency is your superpower today as you organize workflow and resolve operational bottlenecks. Colleagues and subordinates will look up to your problem-solving capabilities.",
-          "finance": "A good day to settle outstanding dues, review loan payments, and eliminate wasteful subscriptions. Smart budgeting will enhance your fiscal resilience.",
-          "relationships": "Avoid bringing workplace stress into your family life or domestic conversations. Express appreciation for the small, silent support provided by your loved ones.",
-          "health": "Your immunity is strong, but do not ignore regular meals and hydration. Watch your gut health by sticking to warm, freshly cooked meals.",
-          "lucky_number": 8,
-          "lucky_color": "Navy Blue",
-          "auspicious_time": "08:00 AM - 09:30 AM",
-          "remedy": "Feed stray dogs or birds and recite 'Om Sham Shanaicharaya Namaha'.",
-          "ratings": {
-            "career": 5,
-            "finance": 4,
-            "love": 3,
-            "health": 4
-          }
-        },
-        "Kumbha": {
-          "summary": "Creative inspiration, joyful romance, and intellectual brightness light up your day.",
-          "moon_sign_position": "Mithuna (5th House from Kumbha)",
-          "chandra_house": 5,
-          "transit_effect": "Positive",
-          "general": "The fifth house Moon awakens your artistic instincts, intellect, and capacity for joy. Engaging in cultural events, hobbies, or lighthearted recreation will replenish your soul.",
-          "career": "Out-of-the-box thinking will give you an edge in marketing, conceptual design, and strategic planning. Your enthusiasm motivates peers to embrace innovative methodologies.",
-          "finance": "Calculated, intelligent investments may show promising trends, but avoid reckless speculation. Allocate resources for artistic pursuits or gifts that delight loved ones.",
-          "relationships": "A sparkling day for romance, playful flirtation, and heartwarming connection with children. Expressing your true feelings will be met with tender reciprocity.",
-          "health": "Your stamina and mental vitality are in great shape. Enjoy playful physical activities or dance to keep your circulation vibrant.",
-          "lucky_number": 4,
-          "lucky_color": "Electric Blue",
-          "auspicious_time": "12:30 PM - 02:00 PM",
-          "remedy": "Offer durva grass to Lord Ganesha to enhance intellectual clarity.",
-          "ratings": {
-            "career": 4,
-            "finance": 4,
-            "love": 5,
-            "health": 5
-          }
-        },
-        "Meena": {
-          "summary": "Focus on domestic peace, emotional security, and rejuvenating the comfort of your sanctuary.",
-          "moon_sign_position": "Mithuna (4th House from Meena)",
-          "chandra_house": 4,
-          "transit_effect": "Neutral",
-          "general": "The fourth house transit of the Moon brings your attention to home, motherly bonds, and inner peace. Grounding yourself in familiar surroundings will dissolve any accumulated mental fatigue.",
-          "career": "Work from home or tasks requiring quiet contemplation will yield the best outcomes today. Avoid rushing into new corporate ventures; consolidate current responsibilities first.",
-          "finance": "Expenses related to home improvement, vehicle maintenance, or domestic hospitality may arise. These investments bring long-term comfort and emotional satisfaction.",
-          "relationships": "Cherished moments with family and elders will offer solace and valuable life wisdom. Show gratitude to your mother or maternal figures for their unconditional support.",
-          "health": "Emotional calm will be the key to physical wellness; avoid overthinking past events. Deep breathing exercises near fresh air will revitalize your lungs and chest.",
-          "lucky_number": 7,
-          "lucky_color": "Sea Green",
-          "auspicious_time": "05:00 PM - 06:30 PM",
-          "remedy": "Offer water mixed with a little raw milk to the root of a Peepal tree (without touching it on Friday).",
-          "ratings": {
-            "career": 3,
-            "finance": 3,
-            "love": 4,
-            "health": 4
-          }
-        }
-      }
-    },
     "2026-12-26": {
       "date": "2026-12-26",
       "day_of_week": "Saturday",
@@ -601,6 +304,303 @@
             "career": 5,
             "finance": 4,
             "love": 5,
+            "health": 4
+          }
+        }
+      }
+    },
+    "2026-12-27": {
+      "date": "2026-12-27",
+      "day_of_week": "Sunday",
+      "day_of_week_sanskrit": "Ravivara",
+      "panchang": {
+        "tithi": {
+          "name": "Chaturthi",
+          "paksha": "Krishna",
+          "description": "Akhuratha Sankashti Chaturthi, highly propitious for devotion to Bhagwan Ganesha to remove impediments and resolve long-standing obstacles."
+        },
+        "nakshatra": {
+          "name": "Magha",
+          "ruler": "Ketu",
+          "pada": 1,
+          "deity": "Pitris (Ancestral Forefathers)"
+        },
+        "yoga": {
+          "name": "Vishkambha",
+          "nature": "Malefic"
+        },
+        "karana": {
+          "name": "Bava",
+          "nature": "Benefic"
+        },
+        "calendar": {
+          "vikram_samvat": 2083,
+          "shaka_samvat": 1948,
+          "amanta_month": "Margashirsha",
+          "purnimanta_month": "Pausha",
+          "ayana": "Uttarayana",
+          "ritu": "Shishira"
+        },
+        "timings_ist": {
+          "sunrise": "07:12 AM",
+          "sunset": "05:32 PM",
+          "rahu_kaal": "04:15 PM - 05:32 PM",
+          "abhijit_muhurat": "12:01 PM - 12:43 PM",
+          "brahma_muhurta": "05:24 AM - 06:18 AM"
+        },
+        "moon_sign_today": "Simha",
+        "festival_or_vrat": "Akhuratha Sankashti Chaturthi"
+      },
+      "rashifal": {
+        "Mesha": {
+          "summary": "Creative vitality peaks, inspiring novel ventures and joyful connections.",
+          "moon_sign_position": "Simha",
+          "chandra_house": 5,
+          "transit_effect": "Positive",
+          "general": "A buoyant 5th house transit illuminates your intellect and innate self-expression. You will discover inventive ways to navigate lingering domestic or personal tasks.",
+          "career": "Your strategic vision is sharp, enabling you to present concepts with commanding conviction. Colleagues acknowledge your problem-solving prowess readily.",
+          "finance": "Speculative thoughts require due prudence, yet small gains through past investments bring relief. Avoid impulsive retail splurges today.",
+          "relationships": "Heartfelt warmth revives romantic ties and deepens rapport with younger family members. Cherish lighthearted evening exchanges.",
+          "health": "Vitality is robust; channel restless energy into athletic training or yoga. Maintain digestive balance by avoiding acidic meals.",
+          "lucky_number": 9,
+          "lucky_color": "Saffron",
+          "auspicious_time": "09:30 AM - 11:00 AM",
+          "remedy": "Offer water mixed with red flowers and kumkum to Surya Deva in the morning.",
+          "ratings": {
+            "career": 4,
+            "finance": 4,
+            "love": 5,
+            "health": 4
+          }
+        },
+        "Vrishabha": {
+          "summary": "Embrace sanctuary at home to rejuvenate mind and domestic balance.",
+          "moon_sign_position": "Simha",
+          "chandra_house": 4,
+          "transit_effect": "Neutral",
+          "general": "The 4th house transit draws your focus toward home improvement, maternal wellbeing, and inner peace. Quiet contemplative moments will yield immense clarity.",
+          "career": "Avoid rushing administrative tasks and double-check important communications before sending. Steady patience maintains professional composure.",
+          "finance": "Expenditures on family comfort, repairs, or household essentials are highlighted today. Stick to an organized budget framework.",
+          "relationships": "Nurturing conversations clear minor domestic misunderstandings with elders. Offer genuine emotional reassurance to loved ones.",
+          "health": "Watch out for mild chest tightness or lethargy induced by the winter cold. Warm herbal infusions will keep your respiratory tract clear.",
+          "lucky_number": 6,
+          "lucky_color": "Silver White",
+          "auspicious_time": "02:15 PM - 03:45 PM",
+          "remedy": "Offer white sweet treats or milk to a cow, seeking blessings for domestic tranquility.",
+          "ratings": {
+            "career": 3,
+            "finance": 3,
+            "love": 4,
+            "health": 3
+          }
+        },
+        "Mithuna": {
+          "summary": "Courageous communication and lively initiatives spark promising breakthroughs.",
+          "moon_sign_position": "Simha",
+          "chandra_house": 3,
+          "transit_effect": "Positive",
+          "general": "The Moon traversing your 3rd house elevates enterprise, agility, and communicative flair. You will tackle pending chores with vibrant determination.",
+          "career": "Short work-related discussions or writing projects yield productive developments. Collaborative outreach with peers opens unexpected doors.",
+          "finance": "Financial prospects remain steady with modest incentives or returned dues. Wise spending on skill upgrading brings long-term utility.",
+          "relationships": "Siblings and close neighbors provide joyful companionship and sound counsel. Social bonding flourishes through cheerful dialogue.",
+          "health": "Stamina remains elevated, though caution against strain in your shoulders or neck is advised. Gentle stretches will keep tension at bay.",
+          "lucky_number": 5,
+          "lucky_color": "Emerald Green",
+          "auspicious_time": "11:15 AM - 12:45 PM",
+          "remedy": "Chant the Budh Mantra 'Om Budhaya Namaha' 21 times for mental sharpness.",
+          "ratings": {
+            "career": 5,
+            "finance": 4,
+            "love": 4,
+            "health": 4
+          }
+        },
+        "Karka": {
+          "summary": "Financial discernment and refined speech fortify family stability today.",
+          "moon_sign_position": "Simha",
+          "chandra_house": 2,
+          "transit_effect": "Positive",
+          "general": "With the Moon transiting your 2nd house of resources, your focus anchors on financial prudence and familial harmony. Mindful speech resolves lingering domestic disputes.",
+          "career": "Presentations or financial negotiations progress on favorable terms. Your persuasive tone wins support from influential seniors.",
+          "finance": "A propitious moment to plan systematic investments and monitor savings. Inflow of promised cash flows brings psychological ease.",
+          "relationships": "Family discussions regarding shared traditions or celebrations bring collective delight. Savor wholesome home-cooked feasts together.",
+          "health": "Guard against throat irritations or dental sensitivity caused by cold weather. Consume warm turmeric milk before retiring to sleep.",
+          "lucky_number": 2,
+          "lucky_color": "Pearl Cream",
+          "auspicious_time": "07:30 AM - 09:00 AM",
+          "remedy": "Chant 'Om Som Somaya Namaha' and offer white flowers to Bhagwan Shiva.",
+          "ratings": {
+            "career": 4,
+            "finance": 5,
+            "love": 4,
+            "health": 3
+          }
+        },
+        "Simha": {
+          "summary": "Charisma radiates as the Moon graces your sign, commanding natural respect.",
+          "moon_sign_position": "Simha",
+          "chandra_house": 1,
+          "transit_effect": "Positive",
+          "general": "The Moon in your Janma Rashi elevates self-assurance, emotional warmth, and leadership presence. Others instinctively seek your guidance and perspective.",
+          "career": "Take the lead in organizing stalled initiatives; your vision inspires confidence. You make an unforgettable impression in social or professional arenas.",
+          "finance": "Refrain from flamboyant expenditures purely to impress external peers. Focus on solidifying liquidity for strategic upcoming investments.",
+          "relationships": "You radiate affection, drawing loved ones closer with your generous spirit. Ensure you listen as attentively as you express your opinions.",
+          "health": "General vigor is commendable, yet avoid pushing physical thresholds excessively. Balanced rest replenishes your vibrant aura.",
+          "lucky_number": 1,
+          "lucky_color": "Golden Yellow",
+          "auspicious_time": "12:00 PM - 01:30 PM",
+          "remedy": "Recite the Aditya Hridaya Stotra during sunrise for enduring vitality.",
+          "ratings": {
+            "career": 5,
+            "finance": 4,
+            "love": 5,
+            "health": 4
+          }
+        },
+        "Kanya": {
+          "summary": "Introspective solitude and strategic planning pave the way for renewal.",
+          "moon_sign_position": "Simha",
+          "chandra_house": 12,
+          "transit_effect": "Challenging",
+          "general": "The 12th house transit invites contemplation, unwinding, and letting go of unnecessary anxieties. Prioritize mental serenity over social hustle today.",
+          "career": "Reflective behind-the-scenes research yields valuable breakthroughs for forthcoming projects. Postpone critical negotiations for a couple of days.",
+          "finance": "Unanticipated charitable expenses or medical expenditures may crop up. Keep an alert tab on digital transfers and subscription renewals.",
+          "relationships": "Seek meaningful low-key interactions rather than crowded social gatherings. A compassionate listening ear mends a strained bond.",
+          "health": "Disrupted sleep or mental fatigue can be mitigated by evening meditation. Avoid screen exposure at least one hour before bedtime.",
+          "lucky_number": 7,
+          "lucky_color": "Sky Blue",
+          "auspicious_time": "04:00 PM - 05:15 PM",
+          "remedy": "Feed soaked green gram (moong) to birds or cattle in the morning.",
+          "ratings": {
+            "career": 3,
+            "finance": 3,
+            "love": 3,
+            "health": 3
+          }
+        },
+        "Tula": {
+          "summary": "Prosperous social gains and shared aspirations generate immense cheer.",
+          "moon_sign_position": "Simha",
+          "chandra_house": 11,
+          "transit_effect": "Positive",
+          "general": "Transiting your 11th house of gains, the Moon rewards your persistent community efforts. Collaborative endeavors and networking unfold smoothly.",
+          "career": "Mentors and industry peers advocate for your progress, expanding your horizon. Group discussions validate your strategic plans.",
+          "finance": "Income avenues appear resilient, with possibilities of unanticipated returns on past efforts. Excellent time to formulate long-term asset growth.",
+          "relationships": "Friendships bring uplifting companionship and mutual encouragement. Romantic partners share your enthusiasm for forthcoming travel plans.",
+          "health": "Physical stamina is well supported; keep yourself adequately hydrated. Engage in pleasant outdoor walks to remain active.",
+          "lucky_number": 6,
+          "lucky_color": "Rose Pink",
+          "auspicious_time": "01:30 PM - 03:00 PM",
+          "remedy": "Light a ghee lamp before Goddess Lakshmi and chant 'Om Shreem Namaha'.",
+          "ratings": {
+            "career": 5,
+            "finance": 5,
+            "love": 5,
+            "health": 4
+          }
+        },
+        "Vrischika": {
+          "summary": "Professional duty calls, presenting chances to exhibit managerial excellence.",
+          "moon_sign_position": "Simha",
+          "chandra_house": 10,
+          "transit_effect": "Positive",
+          "general": "The Moon occupies your 10th house of status, urging you to showcase disciplined resolve. Your authority and organizational talents will be duly recognized.",
+          "career": "Superiors admire your capacity to handle demanding deadlines with calm efficiency. Clear milestones set today guarantee near-term promotions.",
+          "finance": "Fiscal rewards correspond directly to professional diligence and responsibility. A prudent day to review tax planning or official investments.",
+          "relationships": "Balance career aspirations with domestic commitments to prevent perceived neglect. A supportive chat with your partner restores warmth.",
+          "health": "Watch out for joint stiffness or posture strain from extended sitting. Incorporate brief stretching intervals during desk hours.",
+          "lucky_number": 9,
+          "lucky_color": "Deep Maroon",
+          "auspicious_time": "10:00 AM - 11:30 AM",
+          "remedy": "Recite the Hanuman Chalisa to bolster courage and vanquish obstacles.",
+          "ratings": {
+            "career": 5,
+            "finance": 4,
+            "love": 3,
+            "health": 4
+          }
+        },
+        "Dhanu": {
+          "summary": "Fortuitous winds expand your horizons through wisdom, travel, and grace.",
+          "moon_sign_position": "Simha",
+          "chandra_house": 9,
+          "transit_effect": "Positive",
+          "general": "With the Moon transiting your 9th house of fortune, philosophical optimism uplifts your spirits. Ethical actions and spiritual inquiries bring profound satisfaction.",
+          "career": "Scholarly pursuits, publishing, or international correspondence yield fruitful progress. Mentorship roles bring both honor and personal growth.",
+          "finance": "Auspicious planetary currents favor long-range financial commitments and educational funding. Prosperity flows through well-judged initiatives.",
+          "relationships": "Heartwarming dialogue with father figures or teachers offers profound guidance. Joyous shared moments brighten your marital bond.",
+          "health": "Vitality is elevated and your mindset remains remarkably cheerful. Engaging in mindful breathing or pranayama enhances holistic wellness.",
+          "lucky_number": 3,
+          "lucky_color": "Bright Ochre",
+          "auspicious_time": "08:15 AM - 09:45 AM",
+          "remedy": "Apply a subtle tilak of saffron or sandalwood paste on your forehead.",
+          "ratings": {
+            "career": 5,
+            "finance": 4,
+            "love": 4,
+            "health": 5
+          }
+        },
+        "Makara": {
+          "summary": "Practice deep patience and transform challenges into enduring resilience.",
+          "moon_sign_position": "Simha",
+          "chandra_house": 8,
+          "transit_effect": "Challenging",
+          "general": "An 8th house Moon transit demands introspective calmness and calculated caution. Avoid emotional overreactions to unexpected twists or delays.",
+          "career": "Focus on research, compliance checks, and resolving legacy backlog. Steer clear of unverified office rumors or volatile arguments.",
+          "finance": "Exercise caution regarding shared assets, joint accounts, or loans. Postpone non-essential speculative expenditures for a more auspicious time.",
+          "relationships": "Maintain emotional transparency with your partner to dispel unnecessary doubts. Empathy and calm listening prevent needless misunderstandings.",
+          "health": "Protect your digestive system from rich foods and observe moderation. Gentle yogic stretches alleviate lower back fatigue.",
+          "lucky_number": 8,
+          "lucky_color": "Charcoal Grey",
+          "auspicious_time": "03:00 PM - 04:30 PM",
+          "remedy": "Chant the Mahamrityunjaya Mantra 11 times for inner tranquility and protection.",
+          "ratings": {
+            "career": 3,
+            "finance": 2,
+            "love": 3,
+            "health": 3
+          }
+        },
+        "Kumbha": {
+          "summary": "Harmony in partnerships blossoms through empathetic collaboration and tact.",
+          "moon_sign_position": "Simha",
+          "chandra_house": 7,
+          "transit_effect": "Neutral",
+          "general": "The 7th house Moon emphasizes interpersonal alliances, marital affinity, and commercial contracts. Cooperating gracefully unlocks superior outcomes.",
+          "career": "Collaborative joint projects thrive when you accommodate diverse perspectives. Client negotiations find mutually agreeable common ground.",
+          "finance": "Shared ventures require transparent accounting to safeguard trust. Modest financial gains through commercial partnerships are foreseen.",
+          "relationships": "A wonderfully romantic climate awaits couples who set aside routine grievances. Single natives may encounter someone of charismatic demeanor.",
+          "health": "Energy levels remain stable, but ensure regular hydration and adequate rest. Avoid excessive consumption of rich dairy or sugary foods.",
+          "lucky_number": 4,
+          "lucky_color": "Electric Blue",
+          "auspicious_time": "05:00 PM - 06:15 PM",
+          "remedy": "Donate mustard oil or black sesame seeds to the needy to pacify planetary energies.",
+          "ratings": {
+            "career": 4,
+            "finance": 3,
+            "love": 5,
+            "health": 4
+          }
+        },
+        "Meena": {
+          "summary": "Disciplined effort triumphs over hurdles, bolstering daily productivity.",
+          "moon_sign_position": "Simha",
+          "chandra_house": 6,
+          "transit_effect": "Positive",
+          "general": "The Moon traversing your 6th house energizes your problem-solving capacity and competitive stamina. Obstacles dissolve through persistent attention to detail.",
+          "career": "You outshine competitors through meticulous execution and unmatched diligence. Outstanding day for clearing complicated clerical backlogs.",
+          "finance": "Prudent debt management and settling outstanding bills yield peace of mind. Guard against frivolous borrowing and stick to steady saving habits.",
+          "relationships": "Practical acts of service communicate your loyalty far louder than flowery words. Tend warmly to the needs of elderly relatives.",
+          "health": "Physical resilience is robust, though gut sensitivity warrants simple, wholesome nutrition. Adequate rest prevents subtle burnout.",
+          "lucky_number": 3,
+          "lucky_color": "Pale Yellow",
+          "auspicious_time": "09:00 AM - 10:30 AM",
+          "remedy": "Offer Durva grass to Bhagwan Ganesha while chanting 'Om Gan Ganapataye Namaha'.",
+          "ratings": {
+            "career": 5,
+            "finance": 4,
+            "love": 3,
             "health": 4
           }
         }
